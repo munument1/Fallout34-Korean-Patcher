@@ -201,7 +201,7 @@ def build(*,fo3_path:Path,fnv_path:Path,output_root:Path,
             if updated:
                 load_updated_extra(meta,plan,edids)
                 # Matching original field hashes, not version labels, control writes.
-                merge_main(plan,edids,verified['games'][game])
+                merge_main(plan,edids,verified['games'][game],source_sha256=source_hashes[game])
             dest=mod/meta['esm_filename']
             info=write_copy(src,dest,plan,edids,allow_changed=updated)
             if updated:
@@ -288,7 +288,7 @@ def build(*,fo3_path:Path,fnv_path:Path,output_root:Path,
                       bool(addons['items'] and addons['items']['unmatched_names']) or
                       any(x['unmatched_strings'] for x in addons['mcm'].values()) or
                       any(x.get('status')!='translated' or x.get('unmatched_fields') or x.get('unreviewed_reference_candidates') for x in addons['verified_plugins'].values()) or
-                      bool(addons.get('casino_ui')))
+                      bool(addons.get('casino_ui')) or bool(addons.get('papyrus_ui')))
         summary={'version':2,'status':'REVIEW_REQUIRED' if needs_review else 'PASS',
                  'mod_folder_name':MOD_NAME,
                  'translations':installed,'optional_addons':addons,'fo4_localization_files':copied,

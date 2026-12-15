@@ -27,6 +27,8 @@ def load_rules(data_dir):
         if not HASH.fullmatch(meta['source_sha256']):
             raise ValueError('Invalid source fingerprint')
         rows_to_plan(meta['rows'])
+    if any(r.get('exact_source_only') for meta in doc['plugins'].values() for r in meta['rows']):
+        raise ValueError('Exact identity migration is supported only for main ESMs')
     return doc
 
 
@@ -38,6 +40,7 @@ def rows_to_plan(rows):
         if (not 0 <= key[0] <= 0xffffffff or len(key[1]) != 4 or
             key[1] in ('TES4', 'LAND', 'GRUP') or key[2].encode('ascii') not in ALLOWED_TEXT
             or not isinstance(key[3], int) or key[3] < 0 or not HASH.fullmatch(h)
+            or not isinstance(row.get('exact_source_only', False), bool)
             or not t or '\0' in t or '\ufffd' in t or not re.search('[가-힣]', t)
             or (edid is not None and (not isinstance(edid, str) or edid != edid.casefold()))):
             raise ValueError(f'Invalid 0.9.213 field: {key}')
@@ -48,11 +51,25 @@ def rows_to_plan(rows):
     return plan, ids
 
 
-def merge_main(plan, ids, meta):
+def merge_main(plan, ids, meta, *, source_sha256=None):
     extra, extra_ids = rows_to_plan(meta['rows'])
+    exact = {(int(r['id'], 16), r['type'], r['field'], r['index'])
+             for r in meta['rows'] if r.get('exact_source_only')}
+    applied = 0
     for key, (h, b) in extra.items():
+        if key in exact and source_sha256 != meta['source_sha256']:
+            continue
         edid = extra_ids[key[:2]]
         if key[:2] in ids and ids[key[:2]] != edid:
+            # An exact-version map marker gained an EditorID. Permit only
+            # an identical old field translation, not a different record or
+            # a broad override of other fields sharing this identity.
+            if (key in exact and key[1:4] == ('REFR', 'FULL', 0)
+                and key in plan and plan[key] == (h, b)
+                and all(k == key or k[:2] != key[:2] for k in plan)):
+                ids[key[:2]] = edid
+                applied += 1
+                continue
             raise ValueError(f'Conflicting 0.9.213 EditorID: {key}')
         if key in plan:
             before, existing = plan[key]
@@ -65,7 +82,8 @@ def merge_main(plan, ids, meta):
         else:
             plan[key] = (h, b)
         ids[key[:2]] = edid
-    return len(extra)
+        applied += 1
+    return applied
 
 
 def get_masters(path):

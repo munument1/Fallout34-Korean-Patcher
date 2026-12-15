@@ -12,6 +12,7 @@ from verified_091213 import FILENAME, load_rules, patch_plugin, extract_members,
 
 from runtime_esm_writer import FIELD, HEADER, inspect_structure, sha256, write_copy
 from atomic_shop_translation import translate_swf
+from papyrus_ui_091213 import FILENAME as PEX_FILENAME, load_papyrus_rules, translate_pex
 
 DISPLAY_KEYS = {'displayName', 'pageDisplayName', 'text', 'help'}
 CONFIGS = ('Fallout34', 'F34_Settlements', 'F34_NVSS', 'F34_KARMA', 'F34_MojavePatrols', 'F34_Legendaries')
@@ -19,7 +20,8 @@ CONFIGS = ('Fallout34', 'F34_Settlements', 'F34_NVSS', 'F34_KARMA', 'F34_MojaveP
 
 def verify_addon_data(data_dir: Path, manifest: dict):
     hashes = manifest.get('addon_data_sha256', {})
-    if set(hashes) != {'settlement-names.json', 'settlement-records.json', 'mcm-translations.json', 'atomic-shop-09148.json', 'atomic-bundles.json', 'atomic-items.json', FILENAME, 'casino-ui-091213.json'}:
+    required = {'settlement-names.json', 'settlement-records.json', 'mcm-translations.json', 'atomic-shop-09148.json', 'atomic-bundles.json', 'atomic-items.json', FILENAME, 'casino-ui-091213.json'}
+    if not required <= set(hashes) <= required | {PEX_FILENAME} or (data_dir / PEX_FILENAME).is_file() != (PEX_FILENAME in hashes):
         raise ValueError('Optional add-on translation manifest is incomplete')
     for filename, expected in hashes.items():
         if sha256(data_dir / filename) != expected:
@@ -278,17 +280,19 @@ def translate_addons(source_dir: Path, addon_dir: Path | None, output: Path, dat
         casino = _find(roots, Path('F34_CasinoGames - Main.ba2'))
         casino_file = data_dir / 'casino-ui-091213.json'
         casino_rules = json.loads(casino_file.read_text('utf8')) if casino_file.is_file() else {}
+        pex_rules = load_papyrus_rules(data_dir)
         allowed_casino = {'Interface/F34CasinoGames/' + x + '.swf' for x in ('blackjack', 'caravan', 'roulette', 'slots')}
         if not set(casino_rules) <= allowed_casino:
             raise ValueError('Unexpected casino UI resource')
         if len(casino) == 1:
-            missing = [rel for rel in casino_rules if not _find(roots, Path(rel))]
+            missing = [rel for rel in (*casino_rules, *pex_rules) if not _find(roots, Path(rel))]
             for rel, raw in extract_members(casino[0], missing).items():
                 p = extracted / rel
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_bytes(raw)
         result = _translate_addons(roots + [extracted], output, data_dir)
         result['casino_ui'] = {}
+        result['papyrus_ui'] = {}
         if len(casino) > 1:
             result['ambiguous'].append('F34_CasinoGames - Main.ba2')
         for rel, rules in casino_rules.items():
@@ -306,6 +310,21 @@ def translate_addons(source_dir: Path, addon_dir: Path | None, output: Path, dat
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes(translated)
             result['casino_ui'][rel] = {'status': 'translated', 'translated_strings': len(rules['strings'])}
+        for rel, rules in pex_rules.items():
+            src = _single(_find(roots + [extracted], Path(rel)), rel, result)
+            if not src:
+                continue
+            raw = src.read_bytes()
+            if hashlib.sha256(raw).hexdigest() != rules['source_sha256']:
+                result['papyrus_ui'][rel] = {'status': 'different_version'}
+                continue
+            translated = translate_pex(raw, rules)
+            if src.read_bytes() != raw:
+                raise ValueError('PEX source changed during processing')
+            dest = output / rel
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(translated)
+            result['papyrus_ui'][rel] = {'status': 'translated', 'translated_strings': len(rules['strings'])}
         if len(archive) > 1:
             result['ambiguous'].append('F34_Settlements - Main.ba2')
         return result

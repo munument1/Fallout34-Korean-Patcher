@@ -68,6 +68,24 @@ class Update091213(unittest.TestCase):
         self.assertEqual(plan[key][0][before],value)
         self.assertEqual(len(plan[key][0]),2)
 
+    def test_exact_identity_migration_only_on_reference_hash(self):
+        meta=rule(plugin())
+        row=meta['rows'][0]
+        row.update(type='REFR', edid='mapmarker', exact_source_only=True)
+        key=(0x01000123,'REFR','FULL',0)
+        original=(row['before_sha256'],row['korean'].encode('utf8')+b'\0')
+        plan={key:original}
+        ids={key[:2]:None}
+        self.assertEqual(merge_main(plan,ids,meta,source_sha256='0'*64),0)
+        self.assertIsNone(ids[key[:2]])
+        self.assertEqual(merge_main(plan,ids,meta,source_sha256=meta['source_sha256']),1)
+        self.assertEqual(ids[key[:2]],'mapmarker')
+        self.assertEqual(plan[key],original)
+        ids[key[:2]]=None
+        plan[(key[0],key[1],'FULL',1)]=original
+        with self.assertRaises(ValueError):
+            merge_main(plan,ids,meta,source_sha256=meta['source_sha256'])
+
     def test_named_ba2_extraction_and_bad_size(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'test.ba2'

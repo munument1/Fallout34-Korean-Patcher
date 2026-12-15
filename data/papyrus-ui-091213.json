@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "scripts": {
+    "Scripts/F34CG/BlackjackQuest.pex": {
+      "source_sha256": "80519e1aebf8c924613e03d0adcf88f00b63f0263466cff09e6cfb85b810ed24",
+      "strings": [
+        {
+          "index": 199,
+          "before_sha256": "89a561e9777ce5b1d0c54818bb79c4092b211f85a3ce3466870f0987eafdb650",
+          "korean": "[카지노 게임] 블랙잭 화면을 열지 못했습니다 (Interface\\"
+        },
+        {
+          "index": 195,
+          "before_sha256": "c03d433f46648f6b9dc63924a4de04b73a9639cda90bb805fd688290c78643c1",
+          "korean": "[카지노 게임] 필요한 칩: "
+        },
+        {
+          "index": 196,
+          "before_sha256": "2e520754d5804ae8b5ae1b478504dd3c6de9fe162854d5cffbed3405ade07cae",
+          "korean": " (플레이하려면 칩이 필요합니다)."
+        }
+      ]
+    },
+    "Scripts/F34CG/CaravanQuest.pex": {
+      "source_sha256": "d2bb2774db8ef18d49d30e833e52bfc4e0d45c07549f471652541bc3016ace93",
+      "strings": [
+        {
+          "index": 248,
+          "before_sha256": "98d5e0558d623bfdc9337fa93cf2d7f36a8a5ff72003b1ce545228ea4ab8cbb2",
+          "korean": "[카지노 게임] 캐러밴 화면을 열지 못했습니다 (Interface\\"
+        },
+        {
+          "index": 325,
+          "before_sha256": "cd281ae14b1a13563a88b2df0526e39eb6f96c6bb380ef737de06a7817a5e929",
+          "korean": "[카지노 게임] 경기에서 기권했습니다."
+        }
+      ]
+    },
+    "Scripts/F34CG/RouletteQuest.pex": {
+      "source_sha256": "3474d526efe9a303562c5fd8db9e69622f9d4d4a056a608b1ecfd260f9688148",
+      "strings": [
+        {
+          "index": 122,
+          "before_sha256": "d9da1e41739d4b5808dd2abd85126718b9ec796cb8aad8015bdcdaac7c0cb3ea",
+          "korean": "[카지노 게임] 룰렛 화면을 열지 못했습니다 (Interface\\"
+        },
+        {
+          "index": 118,
+          "before_sha256": "c03d433f46648f6b9dc63924a4de04b73a9639cda90bb805fd688290c78643c1",
+          "korean": "[카지노 게임] 필요한 칩: "
+        },
+        {
+          "index": 119,
+          "before_sha256": "2e520754d5804ae8b5ae1b478504dd3c6de9fe162854d5cffbed3405ade07cae",
+          "korean": " (플레이하려면 칩이 필요합니다)."
+        }
+      ]
+    },
+    "Scripts/F34CG/SlotsQuest.pex": {
+      "source_sha256": "2a5c9b1c3df9a619dcb7006f1447703d7d4b82ebdc5fe9b061337ceea70b505e",
+      "strings": [
+        {
+          "index": 153,
+          "before_sha256": "40e10782dc7f11e9a769d1bf7d2a6bef112ec6f6ce7de87fcb032c8a035d8368",
+          "korean": "[카지노 게임] 슬롯머신 화면을 열지 못했습니다 (Interface\\"
+        },
+        {
+          "index": 151,
+          "before_sha256": "c03d433f46648f6b9dc63924a4de04b73a9639cda90bb805fd688290c78643c1",
+          "korean": "[카지노 게임] 필요한 칩: "
+        },
+        {
+          "index": 152,
+          "before_sha256": "c909996bb726140316109cb16a546f7a6f1477b5a7be2cedf7ae858cde2256a9",
+          "korean": " (보유: 0개)."
+        },
+        {
+          "index": 148,
+          "before_sha256": "b11d83ef61d7c28aafca59f31ebba27e1ca395a773465f4b07157c0ad369b682",
+          "korean": "이 기계에서 사용할 칩이 없습니다."
+        }
+      ]
+    }
+  }
+}

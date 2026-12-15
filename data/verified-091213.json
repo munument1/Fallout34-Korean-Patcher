@@ -72051,9 +72051,81 @@
           "edid": "f34_companiondismisschoice",
           "before_sha256": "722be0034da460fdcb75604838fee1c23754f03310dbdf5ad1974bf3afa1543a",
           "korean": "내 정착지에서 살기"
+        },
+        {
+          "id": "01CA3088",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "4e00c0efb722db03f16543d531175e088577a7b92f12bd8dfb18baeddfeccdfe",
+          "korean": "브로치 씨, 제 '관심사'가 뭔지 말씀드리면 절 바로 가둬버리실걸요."
+        },
+        {
+          "id": "01A4261B",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "4e00c0efb722db03f16543d531175e088577a7b92f12bd8dfb18baeddfeccdfe",
+          "korean": "브로치 씨, 제 '관심사'가 뭔지 말씀드리면 절 바로 가둬버리실걸요."
+        },
+        {
+          "id": "01B3A8CD",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "c44e2a4f33a931b0385b3a8bc4a0f20af39132a6063fbd2637d0020a9ec5586a",
+          "korean": "진짜 피가 아니야, 하크니스. 다른 모든 것과 마찬가지로 합성물이지."
+        },
+        {
+          "id": "01EA7BED",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "6441f07aa37391804cf391db28bb76f5edfaeed1fb2511d4bf94835a4b32a505",
+          "korean": "넌 인간처럼 보이고 행동하도록 만들어졌어. 하지만 인간이 아니야. 증거가 그렇게 말해주고 있어."
+        },
+        {
+          "id": "01FE5690",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "c5c9981e93119bf8d2658efcba1dbcc42ee818848c4034941004b889e092a9ab",
+          "korean": "정말 유감이지만, 사실이야. 넌 인간이 아니야."
+        },
+        {
+          "id": "01984608",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "c44e2a4f33a931b0385b3a8bc4a0f20af39132a6063fbd2637d0020a9ec5586a",
+          "korean": "진짜 피가 아니야, 하크니스. 다른 모든 것과 마찬가지로 합성물이지."
+        },
+        {
+          "id": "01A3A717",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "6441f07aa37391804cf391db28bb76f5edfaeed1fb2511d4bf94835a4b32a505",
+          "korean": "넌 인간처럼 보이고 행동하도록 만들어졌어. 하지만 인간이 아니야. 증거가 그렇게 말해주고 있어."
+        },
+        {
+          "id": "01F116E6",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "c5c9981e93119bf8d2658efcba1dbcc42ee818848c4034941004b889e092a9ab",
+          "korean": "정말 유감이지만, 사실이야. 넌 인간이 아니야."
         }
       ],
-      "unreviewed_candidates": 213
+      "unreviewed_candidates": 205
     },
     "fnv": {
       "source_sha256": "593686f568e9f9b49b52d0bcff34ca60b86dffd78469a8de333302e8601c9be9",
@@ -98913,9 +98985,172 @@
           "edid": "f34_companiondismisschoice",
           "before_sha256": "722be0034da460fdcb75604838fee1c23754f03310dbdf5ad1974bf3afa1543a",
           "korean": "내 정착지에서 살기"
+        },
+        {
+          "id": "01659E49",
+          "type": "MGEF",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_nvdlc01hologrambaseeffect2",
+          "before_sha256": "05063be29b66c4f1447bb8946d18d97f48776fa2666e7cb66a20b9a6f853701b",
+          "korean": "홀로그램 이미지 2"
+        },
+        {
+          "id": "01103446",
+          "type": "MGEF",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_nvdlc01hologrambaseeffect",
+          "before_sha256": "dba63a6aa0cc243b8917bef5485fd04994fb0a959790577af4312e261c003e08",
+          "korean": "홀로그램 이미지"
+        },
+        {
+          "id": "01192021",
+          "type": "MGEF",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_nvdlc03hologrambaseeffect2",
+          "before_sha256": "05063be29b66c4f1447bb8946d18d97f48776fa2666e7cb66a20b9a6f853701b",
+          "korean": "홀로그램 이미지 2"
+        },
+        {
+          "id": "01192020",
+          "type": "MGEF",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_nvdlc03hologrambaseeffect",
+          "before_sha256": "dba63a6aa0cc243b8917bef5485fd04994fb0a959790577af4312e261c003e08",
+          "korean": "홀로그램 이미지"
+        },
+        {
+          "id": "019EE859",
+          "type": "ENCH",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_nvdlc04armorriotgearuniqueoe",
+          "before_sha256": "95de11cabe038caf1e0a8b5e61cdc2283b111938e51db49e8a669fee701ae6d0",
+          "korean": "폭동의 파멸"
+        },
+        {
+          "id": "01E43EAE",
+          "type": "ENCH",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_vlegateswordeffect2",
+          "before_sha256": "c27caeea9efbeea53ec0913bb4316a0a4b5954679bf14ca3769b7c694218929f",
+          "korean": "군단장 검 효과"
+        },
+        {
+          "id": "01CFA433",
+          "type": "ENCH",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_vlegateswordeffect",
+          "before_sha256": "c27caeea9efbeea53ec0913bb4316a0a4b5954679bf14ca3769b7c694218929f",
+          "korean": "군단장 검 효과"
+        },
+        {
+          "id": "01BC12B1",
+          "type": "ENCH",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_nvdlc01starletwrapsobjeffect",
+          "before_sha256": "0cf2cf14e6f0905d0b551b81d682fe11403dfbe1068be8bdd7e4022385043f5d",
+          "korean": "여배우의 분노"
+        },
+        {
+          "id": "01121133",
+          "type": "AMMO",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_ammo4570",
+          "before_sha256": "bd477d3dc1627ecb8f82db22f51cab7dc55e4718d18a03ebbbb15e8e8bfe687f",
+          "korean": ".45-70 정부 표준탄"
+        },
+        {
+          "id": "013C7E72",
+          "type": "AMMO",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_nvdlc02ammo45autop",
+          "before_sha256": "088ec217930a59e53f3aecc20c568159fb0bb0c73031fe830f1935304073faa1",
+          "korean": ".45 자동권총탄, +P"
+        },
+        {
+          "id": "01655C71",
+          "type": "AMMO",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_nvdlc02ammo45auto",
+          "before_sha256": "3d90a2d3ae685c8f58eb2db14815ec3abbc754119302447fb4f2c142156101a8",
+          "korean": ".45 자동권총탄"
+        },
+        {
+          "id": "01B3492A",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "d38858adccfa5789466894942e5188ec20613c86b1dc8e4c43a3a610b9f49793",
+          "korean": "내 앞길을 막는다면, 박살 내주지."
+        },
+        {
+          "id": "01C83621",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "d38858adccfa5789466894942e5188ec20613c86b1dc8e4c43a3a610b9f49793",
+          "korean": "내 앞길을 막는다면, 박살 내주지."
+        },
+        {
+          "id": "01C46C04",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "4d07515a76be77f1cc59d5f5f7f78055cb489048db00fb5b4ba31796f9147e32",
+          "korean": "네가 베가스와 미스터 하우스를 두려워한다면, 그래야 마땅해."
+        },
+        {
+          "id": "01DDB9B5",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "4d07515a76be77f1cc59d5f5f7f78055cb489048db00fb5b4ba31796f9147e32",
+          "korean": "네가 베가스와 미스터 하우스를 두려워한다면, 그래야 마땅해."
+        },
+        {
+          "id": "01F59677",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "397f2e64e8de5f5851fb6a5d4755445f4249e938516e6a9a0d0bb524884b8358",
+          "korean": "행복해 보이지 않는군."
+        },
+        {
+          "id": "01D2D13E",
+          "type": "INFO",
+          "field": "RNAM",
+          "index": 0,
+          "edid": null,
+          "before_sha256": "397f2e64e8de5f5851fb6a5d4755445f4249e938516e6a9a0d0bb524884b8358",
+          "korean": "행복해 보이지 않는군."
+        },
+        {
+          "id": "01157F7E",
+          "type": "REFR",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_canyonwreckagemapmarker",
+          "before_sha256": "530e31b03db3711c9cfced3400ebeffa7ae53df57ee681040841a690c9f1a2e7",
+          "korean": "잔해의 협곡",
+          "exact_source_only": true
         }
       ],
-      "unreviewed_candidates": 542
+      "unreviewed_candidates": 524
     }
   }
 }

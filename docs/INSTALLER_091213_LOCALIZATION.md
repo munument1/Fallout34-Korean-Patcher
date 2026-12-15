@@ -44,3 +44,20 @@ The 70-test suite passed and a fresh full build on the actual 0.9.213 installati
 | FalloutNV34.esm | 221,455 | 18,909 |
 
 All 6,024 selected fields across 14 optional plugins matched. Atomic Shop: 3,129 / 4,473 item names translated; 1,344 remain. The four casino SWFs retain 178 translated literals. Source ESMs were not modified; record/group structure, LAND bytes and critical record counts were verified. Unmatched translation keys do not measure the number of untranslated visible strings. Papyrus display messages and in-game behavior remain unverified. This is not a complete translation.
+
+## Catalogue completion and Papyrus notification pass
+
+Added 26 main ESM mappings (FO3 8, FNV 18), including 16 dialogue fields reusing prior translations, 9 remaining display fields, and one map marker with an EditorID migration allowed only for the exact reference ESM SHA-256. Existing source text and translation fingerprints remain required. The version-specific ESM delta now contains 4,975 entries; the residual audit lists 205 FO3 and 524 FNV candidates, largely internal names, developer notes, sound cues and technical labels, not a count of visible untranslated strings.
+
+Added 1,328 Atomic Shop name mappings and corrected 11 earlier names. Of 4,473 catalogue rows, 4,457 match (99.64%); 16 opaque model codes were left unchanged. The names use reviewed families and controlled variant descriptors; opaque abbreviations were retained when only the object kind was clear. Individual in-game context review is not complete.
+
+Added hash-gated local translation of 12 PEX string table entries in four casino quest scripts, based on matching original PSC notification calls in the local archive. The file header, table indices, all nonselected entries and bytecode are preserved. Only translation deltas and the patcher are distributed, not original or modified game scripts. Other PEX files and in-game notification rendering remain unverified.
+
+The 74-test suite passed. Full rebuild of the reference 0.9.213 install completed with status REVIEW_REQUIRED.
+
+| Input | Edited fields | Unmatched known translation keys |
+|---|---:|---:|
+| Fallout34.esm | 115,369 | 233 |
+| FalloutNV34.esm | 221,473 | 18,902 |
+
+All 6,024 selected optional-plugin fields matched. Atomic Shop: 4,457 / 4,473 names. Casino SWFs: 178 strings. Casino PEX: 12 entries in four scripts, verified against original script bytecode. Source ESMs were not modified, and LAND bytes and record/group structure were preserved. Runtime testing remains necessary.

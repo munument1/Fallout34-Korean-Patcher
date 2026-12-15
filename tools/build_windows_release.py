@@ -47,7 +47,8 @@ def make_release(version: str) -> tuple[Path, str]:
     for game, meta in manifest["games"].items():
         plan, edids = load_canonical(game, meta)
         load_updated_extra(meta, plan, edids)
-        merge_main(plan, edids, verified['games'][game])
+        merge_main(plan, edids, verified['games'][game],
+                   source_sha256=verified['games'][game]['source_sha256'])
         print(f"Verified translation data {game}: {len(plan)} entries", flush=True)
     assets = select_assets()
     print(f"Verified FO4 files: {assets['asset_count']} selected", flush=True)
@@ -79,7 +80,7 @@ def make_release(version: str) -> tuple[Path, str]:
         "data/canonical",
     ]:
         shutil.copytree(ROOT / rel, stage / rel)
-    for filename in ('settlement-names.json', 'settlement-records.json', 'mcm-translations.json', 'atomic-shop-09148.json', 'atomic-bundles.json', 'atomic-items.json', 'verified-091213.json', 'casino-ui-091213.json'):
+    for filename in ('settlement-names.json', 'settlement-records.json', 'mcm-translations.json', 'atomic-shop-09148.json', 'atomic-bundles.json', 'atomic-items.json', 'verified-091213.json', 'casino-ui-091213.json', 'papyrus-ui-091213.json'):
         shutil.copy2(ROOT / 'data' / filename, stage / 'data' / filename)
     shutil.copy2(ROOT / "assets/fo4_korean_sources.json",
                  stage / "assets/fo4_korean_sources.json")
@@ -137,6 +138,7 @@ def make_release(version: str) -> tuple[Path, str]:
             f"{PRODUCT}/data/atomic-items.json",
             f"{PRODUCT}/data/verified-091213.json",
             f"{PRODUCT}/data/casino-ui-091213.json",
+            f"{PRODUCT}/data/papyrus-ui-091213.json",
             f"{PRODUCT}/assets/fo4_korean/Interface/fonts_en.swf",
             f"{PRODUCT}/assets/fo4_korean/Programs/fonts_programs.swf",
             f"{PRODUCT}/licenses/NotoSansKR-OFL.txt",
