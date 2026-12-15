@@ -24,6 +24,7 @@ import tempfile
 from runtime_esm_writer import sha256,write_copy,inspect_structure
 from fo4_korean_assets import BUNDLED,select_assets
 from addon_localization import translate_addons,verify_addon_data
+from verified_091213 import FILENAME, load_rules, merge_main
 
 # In a PyInstaller executable code lives under its temporary extraction path,
 # while the canonical data and FO4 resources are shipped BESIDE the EXE.
@@ -175,6 +176,7 @@ def build(*,fo3_path:Path,fnv_path:Path,output_root:Path,
     manifest,sources=source_preflight(
         sources['fo3'],sources['fnv'],allow_updated_esms=allow_updated_esms)
     verify_addon_data(ROOT/'data',manifest)
+    verified = load_rules(ROOT/'data')
     source_hashes={game:sha256(src) for game,src in sources.items()}
 
     progress('원본 ESM 및 번역 데이터 무결성 검사 완료')
@@ -198,6 +200,8 @@ def build(*,fo3_path:Path,fnv_path:Path,output_root:Path,
             plan,edids=load_canonical(game,meta)
             if updated:
                 load_updated_extra(meta,plan,edids)
+                # Matching original field hashes, not version labels, control writes.
+                merge_main(plan,edids,verified['games'][game])
             dest=mod/meta['esm_filename']
             info=write_copy(src,dest,plan,edids,allow_changed=updated)
             if updated:
@@ -254,6 +258,8 @@ def build(*,fo3_path:Path,fnv_path:Path,output_root:Path,
         addons=translate_addons(sources['fo3'].parent,addon_dir,mod,ROOT/'data')
         if addons['settlements']:
             progress(f"정착지 이름 번역: {addons['settlements']['matched_names']}개")
+        for name,info in addons['verified_plugins'].items():
+            progress(f"{name}: {info['translated_fields']} translated fields")
         for name,info in addons['mcm'].items():
             progress(f"{name} 설정 번역: {info['translated_fields']}개")
         if addons['atomic_shop'] and addons['atomic_shop']['status']=='translated':
@@ -280,7 +286,9 @@ def build(*,fo3_path:Path,fnv_path:Path,output_root:Path,
                       bool(addons['atomic_shop'] and addons['atomic_shop']['status']!='translated') or
                       bool(addons['bundles'] and addons['bundles']['unmatched_keys']) or
                       bool(addons['items'] and addons['items']['unmatched_names']) or
-                      any(x['unmatched_strings'] for x in addons['mcm'].values()))
+                      any(x['unmatched_strings'] for x in addons['mcm'].values()) or
+                      any(x.get('status')!='translated' or x.get('unmatched_fields') or x.get('unreviewed_reference_candidates') for x in addons['verified_plugins'].values()) or
+                      bool(addons.get('casino_ui')))
         summary={'version':2,'status':'REVIEW_REQUIRED' if needs_review else 'PASS',
                  'mod_folder_name':MOD_NAME,
                  'translations':installed,'optional_addons':addons,'fo4_localization_files':copied,

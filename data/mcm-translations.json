@@ -126,5 +126,19 @@
   "Equip companions": "동료 불러오기",
   "Brings Dogmeat (Fallout 4 and Fallout 3), Rex and Nick Valentine to you, revives them and makes them your companions: one human and all the dogs.": "도그밋(폴아웃 4와 폴아웃 3), 렉스와 닉 발렌타인을 불러와 부활시키고 동료로 만듭니다. 인간 동료 한 명과 개들을 함께 데리고 다닐 수 있습니다.",
   "Zip logs": "로그 압축",
-  "Zips the Papyrus and F4SE logs, crash logs and your newest save into F34_Debug_<date>_<time>.zip in the game folder (next to Fallout4.exe). Takes a few seconds.": "Papyrus·F4SE 로그, 충돌 로그와 최신 저장 파일을 게임 폴더의 F34_Debug_<date>_<time>.zip으로 압축합니다. 몇 초가 걸립니다."
+  "Zips the Papyrus and F4SE logs, crash logs and your newest save into F34_Debug_<date>_<time>.zip in the game folder (next to Fallout4.exe). Takes a few seconds.": "Papyrus·F4SE 로그, 충돌 로그와 최신 저장 파일을 게임 폴더의 F34_Debug_<date>_<time>.zip으로 압축합니다. 몇 초가 걸립니다.",
+  "FO4-like": "폴아웃 4 방식",
+  "Fallout 34 - Legendary enemies": "폴아웃 34 - 전설적인 적",
+  "Frequent": "자주",
+  "Legendary enemies": "전설적인 적",
+  "Off": "끄기",
+  "Generic hostile enemies of the Capital Wasteland, the Mojave and their DLC worlds can spawn as legendary (star) enemies, like in Fallout 4: they mutate once when badly hurt and carry a legendary weapon or armour of their own game. Named, unique, quest and friendly characters never do.": "수도 황무지, 모하비와 각 DLC 지역의 일반 적이 폴아웃 4처럼 전설적인 적(별 표시)으로 등장할 수 있습니다. 큰 피해를 입으면 한 번 변이하며 해당 게임의 전설적인 무기나 방어구를 소지합니다. 이름이 있는 캐릭터, 고유 캐릭터, 퀘스트 캐릭터와 우호적인 캐릭터는 제외됩니다.",
+  "How often a generic enemy spawns as a legendary. Rare = half of Fallout 4's rate, FO4-like = Fallout 4's rate (none below level 6, then 10% rising to 20% at level 51, times the difficulty), Frequent = twice that. Off = no new legendary spawns. Enemies that already spawned keep what they are. Default Rare.": "일반 적이 전설적인 적으로 등장하는 빈도입니다. 드묾: 폴아웃 4의 절반. 폴아웃 4 방식: 레벨 6 미만에서는 등장하지 않으며, 이후 10%에서 레벨 51의 20%까지 증가하고 난이도 배율이 적용됩니다. 자주: 폴아웃 4의 두 배. 끄기: 새 전설적인 적이 등장하지 않습니다. 이미 등장한 적에는 영향을 주지 않습니다. 기본값은 드묾입니다.",
+  "Fix NVSS perks": "NVSS 퍽 수정",
+  "Perk point multiplier": "퍽 포인트 배율",
+  "Multiplies the perk points Classic NV Skill System gives at a level-up (its 'Levels per Perk Point'). 1 = its own rate. 2 with 1 level per perk point = 2 perk points every level. Counts for level-ups from now on.": "레벨이 오를 때 클래식 뉴 베가스 기술 시스템에서 지급하는 퍽 포인트에 배율을 적용합니다. 1은 기존 지급량입니다. 퍽 포인트당 레벨이 1이고 배율이 2이면 레벨마다 퍽 포인트 2점을 받습니다. 앞으로 오르는 레벨부터 적용됩니다.",
+  "Redoes the change-over to Classic NV Skill System: every skill below its converted Fallout 34 value is raised to it (never lowered), Fallout 34 perks you hold become its copies, and your unspent perk points are set to what Classic NV Skill System gives for your level minus the perk ranks you have taken. Only runs when you press it.": "클래식 뉴 베가스 기술 시스템으로의 전환을 다시 수행합니다. 폴아웃 34 변환값보다 낮은 기술은 해당 값까지 올리고(낮추지는 않음), 보유한 폴아웃 34 퍽은 클래식 시스템의 대응 퍽으로 교체합니다. 미사용 퍽 포인트는 현재 레벨까지 클래식 시스템에서 지급하는 양에서 이미 획득한 퍽 등급 수를 뺀 값으로 설정합니다. 버튼을 누를 때만 실행됩니다.",
+  "Atoms for every original Fallout 3 / New Vegas achievement you earn (123 of them).": "폴아웃 3와 뉴 베가스의 기존 업적을 달성할 때마다 받는 아톰입니다. 업적은 총 123개입니다.",
+  "Skip Tranquility Lane": "고요의 길 건너뛰기",
+  "Fallout 3, Vault 112 only: ends Tranquility Lane with the Failsafe (good karma) ending, as if you had run the failsafe: +300 karma, you wake up beside your pod and Dad, and Waters of Life continues. Use it inside Vault 112 or in Tranquility Lane; your items come back as usual.": "폴아웃 3의 볼트 112 전용 기능입니다. 비상 안전장치를 작동한 것처럼 고요의 길을 선한 카르마 결말로 종료합니다. 카르마가 300 증가하고 캡슐과 아버지 옆에서 깨어나며 생명의 물 퀘스트가 이어집니다. 볼트 112 또는 고요의 길 안에서 사용하세요. 아이템은 평소처럼 반환됩니다."
 }

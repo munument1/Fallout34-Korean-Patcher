@@ -1,0 +1,29 @@
+﻿# Fallout34 0.9.213 compatibility and localization audit
+
+Reference: user-owned Fallout34 0.9.213 installation, 2026-12-15. No converted game assets are included in the repository.
+
+## Verified changes
+
+- Added 1,147 exact text-fingerprint candidates to the two updated ESM plans (FO3 789, FNV 358). Existing translations and old converter variants are retained.
+- Added 5,982 localized fields across 14 optional ESP/ESL files, including fixes, creatures, traveling traders, legendary enemies, power armor, workbenches, settlements, casino games and online.
+- Added 14 MCM strings. The five installed MCM configs were translated (145 field occurrences, no unmatched display strings).
+- Read selected Atomic Shop and casino resources from local GNRL BA2 archives when no loose copy is present. No archive or game plugin is bundled or modified.
+- Casino: 178 reviewed display literals (blackjack 12, caravan 117, roulette 36, slots 13), exact SWF SHA-256 gating and reversible ABC string-pool edits. Script identifiers and ambiguous literals are not indiscriminately replaced.
+
+## Local static validation
+
+The full MO2 output was successfully generated from the actual 0.9.213 source ESMs. The input and output record/group structure and LAND bytes were verified.
+
+| Input | Edited fields | Unmatched known translation keys |
+|---|---:|---:|
+| Fallout34.esm | 114,185 | 1,287 |
+| FalloutNV34.esm | 218,829 | 21,480 |
+
+The unmatched counts are version/identity/hash mismatches, not a count of actual remaining English lines. The preliminary field audit found 1,389 FO3 and 3,168 FNV unreviewed English candidates after the new exact-text reuse pass (including technical names and prior untranslated text).
+
+Final add-on-only validation: 5,982 fields applied, zero unmatched selected plugin fields; 48 other candidate fields were deliberately not translated, including technical names or unresolved proper names. Atomic Shop: 88 UI literals, 8 bundle names, 961 item names; 3,512 item names remain unmatched. All four casino SWFs passed round-trip static validation. Papyrus display messages, full casino behavior, UI rendering and general in-game stability remain unverified. The KARMA add-on was not present in this test installation.
+
+The 70-test regression suite passed. The prior HUD fix (HP/AP/방사능 and original glyph metrics) is included. The experimental converter UTF-8 binary patch is not part of this update.
+
+Other installations may have different generated FormIDs or master lists. Translation requires matching field hashes and record identity; mismatches are preserved and reported. Settlement names additionally retain the legacy EditorID-based path. Do not interpret the report as a complete translation or a guarantee of in-game compatibility.
+
