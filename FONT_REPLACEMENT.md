@@ -88,3 +88,5 @@ python tools/audit_fo4_swf_glyphs.py "assets/fo4_korean"
 1.11.240.0 / HeadlessHarness 0.3.0 / 2560×1440에서 기존 폰트 복원 후보의 HP·AP는 정상 표시됐으나, 방사능 표시의 마지막 글자 오른쪽이 잘렸습니다. 원본 HUDMenu.swf에서는 RADS_tf와 RadsNumber_tf가 별도 필드입니다. 기존 '방사능'의 advance는 FontID 7/8에서 각각 52,100/48,840으로 원래 RADS(43,780/43,860)보다 큽니다.
 
 `Interface/Translate_en.txt`의 `$RADS`만 방사선량 단위인 '라드'로 변경했습니다. FontID 7/8의 advance는 33,900/31,760으로 원래 RADS보다 작습니다. UTF-16LE BOM, 나머지 번역, 전체 폰트 SWF 및 HUD SWF는 보존했습니다. HeadlessHarness로 실제 +7 및 +25 라드의 숫자·글자·방사능 아이콘이 잘리지 않는 것을 확인했습니다. 자동 테스트 76개 통과(문구 폭 회귀 검사 포함). 모든 해상도와 HUD 교체 모드까지 검증한 것은 아닙니다.
+
+사용자 요청에 따라 최종 표기는 HP/AP와 통일하여 원래 영문 `RADS`로 복원했습니다. HeadlessHarness 0.3.0 / Fallout 4 1.11.240.0에서 `+7 RADS`, `+25 RADS`의 숫자·영문·아이콘 전체 표시를 확인했습니다. 위 '라드' 검증은 중간 후보에 대한 기록입니다. 자동 테스트 76개 통과.

@@ -16,13 +16,15 @@ class HudMetricsTests(unittest.TestCase):
     def test_rads_label_fits_original_hud_width(self):
         assets = ROOT / 'assets/fo4_korean'
         lines = (assets / 'Interface/Translate_en.txt').read_text('utf-16').splitlines()
-        self.assertEqual([line for line in lines if line.startswith('$RADS\t')],
-                         ['$RADS\t\ub77c\ub4dc'])
+        labels = [line.split('\t', 1)[1] for line in lines if line.startswith('$RADS\t')]
+        self.assertEqual(labels, ['RADS'])
+        report = json.loads((ROOT / 'docs/FONT_REBUILD_REPORT.json').read_text('utf-8'))
+        metrics = report['files']['Interface/fonts_en.swf']['hud_metrics_restoration']['faces']
         _, tags = read_swf(assets / 'Interface/fonts_en.swf')
         for fid in FACES:
             font = face(tags, fid)
-            self.assertLessEqual(label_width(font, '\ub77c\ub4dc'),
-                                 label_width(font, 'RADS'))
+            self.assertEqual(label_width(font, labels[0]),
+                             metrics[str(fid)]['label_advances']['RADS']['original'])
 
     def test_signed_rect(self):
         for values in [(-13, 1000, -400, 15), (0, 0, 0, 0), (-50, 55, -30, 80)]:
