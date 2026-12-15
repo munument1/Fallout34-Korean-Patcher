@@ -1,7 +1,7 @@
 """Version-gated FO4 Papyrus display literals.
 
-Only scripts whose source explicitly passes these literals to Debug.Notification
-are selected. The compiled string table indices and whole-file fingerprints
+Only source- or bytecode-verified display literals are selected. The
+compiled string table indices and whole-file fingerprints
 are fixed. No instructions, names, offsets relative to an object, or other
 string table entries are changed. Modified scripts are generated locally.
 """
@@ -13,8 +13,20 @@ import re
 import struct
 
 FILENAME = 'papyrus-ui-091213.json'
-ALLOWED = {'Scripts/F34CG/' + name + 'Quest.pex'
-           for name in ('Blackjack', 'Caravan', 'Roulette', 'Slots')}
+ALLOWED = {
+    **{'scripts/f34cg/' + name + 'quest.pex': {'F34_CasinoGames - Main.ba2'}
+       for name in ('blackjack', 'caravan', 'roulette', 'slots')},
+    'scripts/f34p/nvsslink.pex': {'F34_NVSS - Main.ba2'},
+    'scripts/f34s/atomicshopscript.pex': {'F34_Settlements - Main.ba2'},
+    'scripts/f34wb/benchquest.pex': {'F34_Workbenches - Main.ba2'},
+    **{'scripts/f34/' + name + '.pex': {'Fallout34 - Main.ba2', 'FalloutNV34 - Main.ba2'}
+       for name in ('bootstrap', 'casino', 'companionframework', 'debugactions')},
+    **{'scripts/f34/' + name + '.pex': {'Fallout34_2 - Main.ba2', 'FalloutNV34 - Main.ba2'}
+       for name in ('nvstart', 'options', 'postgame', 'worldtour')},
+    'scripts/f3/dlc02montgomeryscript.pex': {'Fallout34_2 - Main.ba2'},
+    'scripts/fnv/nvdlc02narratorscript.pex': {'FalloutNV34_2 - Main.ba2'},
+    'scripts/f34mp/controller.pex': set(),
+}
 
 
 def _digest(raw):
@@ -58,9 +70,15 @@ def load_papyrus_rules(data_dir: Path):
     if not path.is_file():
         return {}
     doc = json.loads(path.read_text('utf8'))
-    if doc.get('schema') != 1 or not set(doc['scripts']) <= ALLOWED:
+    names = [name.casefold() for name in doc['scripts']]
+    if (doc.get('schema') != 2 or len(set(names)) != len(names)
+        or not set(names) <= set(ALLOWED)):
         raise ValueError('Unexpected PEX translation target')
-    for rules in doc['scripts'].values():
+    for name, rules in doc['scripts'].items():
+        archives = rules['archives']
+        if (not isinstance(archives, list) or len(set(archives)) != len(archives)
+            or set(archives) != ALLOWED[name.casefold()]):
+            raise ValueError('Unexpected PEX archive mapping')
         if not re.fullmatch('[0-9a-f]{64}', rules['source_sha256']):
             raise ValueError('Invalid PEX fingerprint')
         seen = set()

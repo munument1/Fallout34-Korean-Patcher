@@ -61,3 +61,20 @@ The 74-test suite passed. Full rebuild of the reference 0.9.213 install complete
 | FalloutNV34.esm | 221,473 | 18,902 |
 
 All 6,024 selected optional-plugin fields matched. Atomic Shop: 4,457 / 4,473 names. Casino SWFs: 178 strings. Casino PEX: 12 entries in four scripts, verified against original script bytecode. Source ESMs were not modified, and LAND bytes and record/group structure were preserved. Runtime testing remains necessary.
+
+## Direct display-call audit
+
+Re-audited the generated Pass6 ESMs rather than relying on source-only candidate lists. The actual remaining English candidate totals matched the previous inventory (205 FO3, 524 FNV). Added five exact existing dictionary mappings for M.A.R.Go.T. and two duplicated creature-effect names, leaving 204 and 520 candidates respectively. These remaining lists include non-display names, quest developer notes, sound directions, identifiers, passwords and intentionally retained acronyms; they are not a count of visible untranslated text.
+
+The local-only audit tool `tools/audit_papyrus_display.py` walks PEX string references and typed instructions using the FO4 format cross-checked with [Champollion's reader](https://github.com/Orvid/Champollion/blob/main/Pex/FileReader.cpp) and [opcode definitions](https://github.com/Orvid/Champollion/blob/main/Pex/Instruction.cpp). Reproduce with `python tools/audit_papyrus_display.py <converted-install-folder> <local-report.json>`. The 0.9.213 audit inspected 20,071 archive/loose PEX occurrences (19,976 distinct paths); 28 unique candidate binaries were instruction-parsed, with no parse failures. Direct literal arguments to Debug.Notification / Debug.MessageBox were checked for exclusive string-table references. Added 34 new entries across 14 more scripts, including NVSS, workshops, the Atomic Shop, patrols and core alerts. The earlier casino source-verified 12 entries remain. No broad string replacement, recompilation, or translation of arbitrary code/identifier strings was used.
+
+The schema-2 PEX manifest uses an explicit script/archive allowlist, exact binary and string hashes, loose-file precedence, and rejects conflicting copies of a shared script. Matching shared FO3/FNV copies generate only one loose override. Dynamic expressions not independently verified, non-PEX hardcoded DLL text, and actual runtime display remain outside this pass.
+
+Full reference-install rebuild completed with REVIEW_REQUIRED. All 75 tests passed; all 18 selected scripts and 46 entries were generated, with their complete post-string-table bytecode and every nonselected string independently verified unchanged. Source ESMs and LAND/record/group structure were preserved.
+
+| Input | Edited fields | Unmatched known translation keys |
+|---|---:|---:|
+| Fallout34.esm | 115,370 | 233 |
+| FalloutNV34.esm | 221,477 | 18,902 |
+
+All 6,024 selected optional-plugin fields still match; 4,457 / 4,473 Atomic Shop names and 178 casino SWF strings remain applied. Main 0.9.213 delta: 4,980 mappings. A successful structural build does not establish in-game compatibility.

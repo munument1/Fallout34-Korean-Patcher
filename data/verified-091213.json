@@ -72123,9 +72123,18 @@
           "edid": null,
           "before_sha256": "c5c9981e93119bf8d2658efcba1dbcc42ee818848c4034941004b889e092a9ab",
           "korean": "정말 유감이지만, 사실이야. 넌 인간이 아니야."
+        },
+        {
+          "id": "01CBAE69",
+          "type": "NPC_",
+          "field": "FULL",
+          "index": 0,
+          "edid": "f34_tactvoice_dlc03margot",
+          "before_sha256": "1c4afa54f3556f68f18e979c50e28dc5a435e700115574a0887f3e0fc76642cf",
+          "korean": "마고(M.A.R.Go.T.)"
         }
       ],
-      "unreviewed_candidates": 205
+      "unreviewed_candidates": 204
     },
     "fnv": {
       "source_sha256": "593686f568e9f9b49b52d0bcff34ca60b86dffd78469a8de333302e8601c9be9",
@@ -99148,9 +99157,45 @@
           "before_sha256": "530e31b03db3711c9cfced3400ebeffa7ae53df57ee681040841a690c9f1a2e7",
           "korean": "잔해의 협곡",
           "exact_source_only": true
+        },
+        {
+          "id": "0111D9ED",
+          "type": "SPEL",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_legionmongrelhamstring",
+          "before_sha256": "a5ff71080f19a5464ef254dee19d37201b4869de8a494a78610491cd46fff653",
+          "korean": "군단 잡종견의 다리 물어뜯기"
+        },
+        {
+          "id": "010EB40E",
+          "type": "SPEL",
+          "field": "FULL",
+          "index": 0,
+          "edid": "fnv_deathclawknockback",
+          "before_sha256": "bb76b471a1689987e5e0d296793d53443c502a3d1e0fee65223252fb74e4317b",
+          "korean": "데스클로 밀쳐내기"
+        },
+        {
+          "id": "01A9D7BC",
+          "type": "SPEL",
+          "field": "FULL",
+          "index": 0,
+          "edid": "f34_legionmongrelhamstring_hitspell",
+          "before_sha256": "a5ff71080f19a5464ef254dee19d37201b4869de8a494a78610491cd46fff653",
+          "korean": "군단 잡종견의 다리 물어뜯기"
+        },
+        {
+          "id": "0199A3CA",
+          "type": "SPEL",
+          "field": "FULL",
+          "index": 0,
+          "edid": "f34_deathclawknockback_hitspell",
+          "before_sha256": "bb76b471a1689987e5e0d296793d53443c502a3d1e0fee65223252fb74e4317b",
+          "korean": "데스클로 밀쳐내기"
         }
       ],
-      "unreviewed_candidates": 524
+      "unreviewed_candidates": 520
     }
   }
 }

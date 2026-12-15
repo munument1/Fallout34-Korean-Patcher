@@ -8,6 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 from papyrus_ui_091213 import FILENAME, load_papyrus_rules, parse_pex, translate_pex
+from audit_papyrus_display import audit
 
 
 def digest(raw):
@@ -29,8 +30,8 @@ class PapyrusUI(unittest.TestCase):
         manifest = json.loads((data / 'canonical/manifest.json').read_text('utf8'))
         self.assertEqual(digest((data / FILENAME).read_bytes()), manifest['addon_data_sha256'][FILENAME])
         rules = load_papyrus_rules(data)
-        self.assertEqual(len(rules), 4)
-        self.assertEqual(sum(len(r['strings']) for r in rules.values()), 12)
+        self.assertEqual(len(rules), 18)
+        self.assertEqual(sum(len(r['strings']) for r in rules.values()), 46)
 
     def test_exact_string_and_bytecode_preservation(self):
         raw = pex([b'Debug', b'Notification', b'An alert.'])
@@ -51,3 +52,31 @@ class PapyrusUI(unittest.TestCase):
         for raw in (b'bad', bytes(20), pex([b'a'])[:20]):
             with self.assertRaises(ValueError):
                 parse_pex(raw)
+
+    def test_direct_call_audit_accounts_for_other_string_uses(self):
+        strings = [b'Test', b'Quest', b'', b'Run', b'None', b'Debug',
+                   b'Notification', b'An alert.', b'::temp0']
+        def u16(n):
+            return struct.pack('<H', n)
+        def ident(i):
+            return b'\x01' + u16(i)
+        def literal(i):
+            return b'\x02' + u16(i)
+        def compiled(shared):
+            prefix = parse_pex(pex(strings))[0]
+            table = b''.join(u16(len(s)) + s for s in strings)
+            call = (bytes([25]) + ident(5) + ident(6) + b'\x00' +
+                    b'\x03' + struct.pack('<i', 1) + literal(7))
+            assignment = bytes([13]) + ident(8) + literal(7)
+            function = (u16(4) + u16(2) + bytes(5) + u16(0) + u16(0) +
+                        u16(2 if shared else 1) + call + (assignment if shared else b''))
+            obj = (u16(1) + u16(2) + bytes(5) + u16(2) +
+                   u16(0) + u16(0) + u16(0) + u16(1) +
+                   u16(2) + u16(1) + u16(3) + function)
+            suffix = b'\x00' + u16(0) + u16(1) + u16(0) + struct.pack('<I', len(obj)) + obj
+            return prefix + table + suffix
+        for shared in (False, True):
+            names, refs, hits = audit(compiled(shared))
+            self.assertEqual(names[7], b'An alert.')
+            self.assertEqual(hits[7], [('Run', 'Notification', 0)])
+            self.assertEqual(refs[7], 2 if shared else 1)

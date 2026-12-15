@@ -285,7 +285,7 @@ def translate_addons(source_dir: Path, addon_dir: Path | None, output: Path, dat
         if not set(casino_rules) <= allowed_casino:
             raise ValueError('Unexpected casino UI resource')
         if len(casino) == 1:
-            missing = [rel for rel in (*casino_rules, *pex_rules) if not _find(roots, Path(rel))]
+            missing = [rel for rel in casino_rules if not _find(roots, Path(rel))]
             for rel, raw in extract_members(casino[0], missing).items():
                 p = extracted / rel
                 p.parent.mkdir(parents=True, exist_ok=True)
@@ -293,6 +293,24 @@ def translate_addons(source_dir: Path, addon_dir: Path | None, output: Path, dat
         result = _translate_addons(roots + [extracted], output, data_dir)
         result['casino_ui'] = {}
         result['papyrus_ui'] = {}
+        # Loose files win. If a shared script is packed in both converted
+        # games, translate only when all available copies are identical.
+        pex_payloads = {}
+        pex_ambiguous = set()
+        for name in sorted({n for rules in pex_rules.values() for n in rules['archives']}):
+            wanted_pex = [rel for rel, rules in pex_rules.items()
+                          if name in rules['archives'] and not _find(roots, Path(rel))]
+            if not wanted_pex:
+                continue
+            archives = _find(roots, Path(name))
+            if len(archives) > 1:
+                pex_ambiguous.update(wanted_pex)
+                result['ambiguous'].append(name)
+            elif archives:
+                for rel, raw in extract_members(archives[0], wanted_pex).items():
+                    if rel in pex_payloads and pex_payloads[rel] != raw:
+                        pex_ambiguous.add(rel)
+                    pex_payloads[rel] = raw
         if len(casino) > 1:
             result['ambiguous'].append('F34_CasinoGames - Main.ba2')
         for rel, rules in casino_rules.items():
@@ -311,15 +329,20 @@ def translate_addons(source_dir: Path, addon_dir: Path | None, output: Path, dat
             dest.write_bytes(translated)
             result['casino_ui'][rel] = {'status': 'translated', 'translated_strings': len(rules['strings'])}
         for rel, rules in pex_rules.items():
-            src = _single(_find(roots + [extracted], Path(rel)), rel, result)
-            if not src:
+            loose = _find(roots, Path(rel))
+            if len(loose) > 1 or rel in pex_ambiguous:
+                result['papyrus_ui'][rel] = {'status': 'ambiguous_source'}
+                result['ambiguous'].append(rel)
                 continue
-            raw = src.read_bytes()
+            src = loose[0] if loose else None
+            raw = src.read_bytes() if src else pex_payloads.get(rel)
+            if raw is None:
+                continue
             if hashlib.sha256(raw).hexdigest() != rules['source_sha256']:
                 result['papyrus_ui'][rel] = {'status': 'different_version'}
                 continue
             translated = translate_pex(raw, rules)
-            if src.read_bytes() != raw:
+            if src and src.read_bytes() != raw:
                 raise ValueError('PEX source changed during processing')
             dest = output / rel
             dest.parent.mkdir(parents=True, exist_ok=True)
