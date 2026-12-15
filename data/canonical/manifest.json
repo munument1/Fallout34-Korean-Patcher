@@ -120,12 +120,12 @@
   },
   "addon_data_sha256": {
     "settlement-names.json": "3906f7a9ff391b91fef7c5396f1774571a580906501ec7cc9e2387aa21aa14ed",
-    "mcm-translations.json": "7f50ddea1d1e0f36abe378dfdb4915848cf8be5230d7b5367e3306f70e3577f1",
+    "mcm-translations.json": "aa0bb21c3a417c78ebbccd765c08d752e9463a0da2dd593acdc185bffcdca65d",
     "atomic-shop-09148.json": "51f1a63649fa5024712628503cc47d8a330ac46b059749561c73dcabe44112f5",
     "atomic-bundles.json": "0a5249b33e12cb14a649aa44907e43ece9cd7bc9205f17ec172e21d3dfe0f691",
     "settlement-records.json": "4a8f01d86ac610d5ce47622c241b511921ed7951725c4f709c0cd4fa1542c140",
     "atomic-items.json": "d9530982cf354c08abb136da807824d40c379682226c9a8ff00d9caca965ab33",
-    "verified-091213.json": "17802fd7502f2f0873ae18403017cbc1cc9076668cf62c70dae603946e0df6f9",
-    "casino-ui-091213.json": "40ea0d2d1bdc32e3e9c86e4154c6f78f84519f7d92c66a7d7790e370a766c25a"
+    "verified-091213.json": "35bd214ecb8c45d38b617541f810e861ad8608545a83fe439abbac38daaf59ce",
+    "casino-ui-091213.json": "ce0c4ac39e42ccf2bbefdb13793746a4fb2f7946231df9938528c17eebed9b7a"
   }
 }
