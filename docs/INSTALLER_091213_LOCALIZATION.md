@@ -31,3 +31,16 @@ Other installations may have different generated FormIDs or master lists. Transl
 ## Follow-up text reuse pass
 
 An additional 3,234 ESM fields (FO3 776; FNV 2,458) were matched against existing translations using constrained formatting variants and structurally verified New Vegas text pairs. This brings the 0.9.213 ESM delta to 4,381 fields. Another 346 Atomic Shop names reuse unambiguous existing translations. Previous catalog variants are retained with ID/category/type/text-hash matching. The remaining preliminary ESM candidates number 613 FO3 and 710 FNV; 3,166 catalog names remain outside the selected mappings. The 70-test regression suite passed again. These follow-up mappings have not undergone a fresh full output or in-game validation.
+
+## Residual localization pass and full rebuild
+
+The next pass added 568 ESM fields (FO3 400, FNV 168), including 295 prior verified translations, 227 direct translations and 46 static-name adaptations; and 42 direct optional-plugin translations. It also added 1,822 catalog names (15 exact variants, 27 happiness-suffix mappings, and 1,780 glossary-generated names). Glossary results are not individually context-reviewed. The current ESM delta contains 4,949 entries; the preliminary residual lists contain 213 FO3 and 542 FNV candidates (including internal labels, developer notes and passwords). Six optional-plugin names remain intentionally untranslated.
+
+The 70-test suite passed and a fresh full build on the actual 0.9.213 installation completed with status REVIEW_REQUIRED:
+
+| Input | Edited fields | Unmatched known translation keys |
+|---|---:|---:|
+| Fallout34.esm | 115,361 | 241 |
+| FalloutNV34.esm | 221,455 | 18,909 |
+
+All 6,024 selected fields across 14 optional plugins matched. Atomic Shop: 3,129 / 4,473 item names translated; 1,344 remain. The four casino SWFs retain 178 translated literals. Source ESMs were not modified; record/group structure, LAND bytes and critical record counts were verified. Unmatched translation keys do not measure the number of untranslated visible strings. Papyrus display messages and in-game behavior remain unverified. This is not a complete translation.
