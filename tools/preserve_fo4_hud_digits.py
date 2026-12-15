@@ -26,7 +26,7 @@ def read_swf(path):
     return data[:start], tags
 
 
-def read_font(body, font_id=7):
+def read_font(body, font_id=7, *, allow_digit_kerning=False):
     # Only the known DefineFont3 HUD face is accepted, including its bold flag.
     if struct.unpack_from('<H', body)[0] != font_id or not body[2] & 128:
         raise ValueError(f'Expected font {font_id} with layout')
@@ -52,7 +52,7 @@ def read_font(body, font_id=7):
     if len(kerning) != 2 + n * struct.calcsize(pair_fmt):
         raise ValueError('Invalid font layout')
     for pair in struct.iter_unpack(pair_fmt, kerning[2:]):
-        if any(48 <= c <= 57 for c in pair[:2]):
+        if not allow_digit_kerning and any(48 <= c <= 57 for c in pair[:2]):
             raise ValueError('Digit kerning requires explicit handling')
     return dict(prefix=body[:base], offsets=offset_fmt, code_fmt=code_fmt,
                 codes=codes, shapes=shapes, advances=advances, bounds=bounds,

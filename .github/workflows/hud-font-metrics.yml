@@ -1,0 +1,53 @@
+name: Build HUD font metrics candidate
+on:
+  push:
+    branches: [fix/hud-font-metrics]
+    paths:
+      - tools/restore_fo4_hud_metrics.py
+      - tests/test_hud_metrics.py
+      - .github/workflows/hud-font-metrics.yml
+permissions:
+  contents: write
+concurrency:
+  group: hud-font-metrics-candidate
+  cancel-in-progress: false
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore and measure both HUD faces
+        run: python tools/restore_fo4_hud_metrics.py
+      - name: Verify candidate and existing fixes
+        run: |
+          python -m unittest discover -s tests -p 'test_hud*.py' -v
+          python -m unittest discover -s tests -p test_terminal_font.py -v
+          PYTHONPATH=tools python -c 'from fo4_korean_assets import select_assets; print(select_assets()["asset_count"])'
+          python tools/audit_fo4_swf_glyphs.py assets/fo4_korean
+      - name: Package test override
+        run: |
+          mkdir -p work/hud-font-metrics/Interface
+          cp assets/fo4_korean/Interface/fonts_en.swf work/hud-font-metrics/Interface/
+          cp docs/FONT_REBUILD_REPORT.json work/hud-font-metrics/
+          printf '%s\n' 'MO2: install as a separate mod, override the Korean patch fonts_en.swf, restart Fallout 4, verify HP/AP/RADS/ammo/terminal. Static verification only; in-game pending.' > work/hud-font-metrics/README.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Fallout34-HUD-Font-Metrics-Test
+          path: work/hud-font-metrics/
+          retention-days: 30
+      - name: Commit verified candidate to fix branch only
+        run: |
+          test "$GITHUB_REF_NAME" = 'fix/hud-font-metrics'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/fo4_korean/Interface/fonts_en.swf assets/fo4_korean_sources.json docs/FONT_REBUILD_REPORT.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Restore original HUD advances and fit full Hangul glyphs'
+            git push origin HEAD:"$GITHUB_REF_NAME"
+          fi

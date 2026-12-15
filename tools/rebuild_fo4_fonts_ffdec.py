@@ -12,6 +12,7 @@ from pathlib import Path
 
 from audit_fo4_swf_glyphs import parse_swf,swf_tags
 from preserve_fo4_hud_digits import preserve_hud_digits
+from restore_fo4_hud_metrics import preserve_hud_metrics
 from preserve_fo4_terminal_ascii import preserve_terminal_ascii
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -73,6 +74,7 @@ def build(ffdec:Path,regular:Path,bold:Path,output:Path,apply:bool):
             raise ValueError(f'FFDec failed for {rel}: {completed.stdout[:1800]}')
         if rel=='Interface/fonts_en.swf':
             preserve_hud_digits(before,dest)
+            hud_metrics = preserve_hud_metrics(before,dest)
             preserve_terminal_ascii(before,dest)
         after_meta=parse_swf(dest)
         after_ids={f['font_id']:f for f in after_meta['font_tags']}
@@ -120,6 +122,7 @@ def build(ffdec:Path,regular:Path,bold:Path,output:Path,apply:bool):
              'embedded_korean_syllables_per_replaced_font':11172}
         if rel=='Interface/fonts_en.swf':
             manifest['files'][rel]['preserved_hud_digits']={'font_id':7,'characters':'0123456789'}
+            manifest['files'][rel]['hud_metrics_restoration']={'faces':hud_metrics,'in_game_verified':False}
             manifest['files'][rel]['preserved_terminal_ascii']={'font_id':6,'codepoints':'U+0020-U+007E'}
         print('PASS',rel,'full Hangul fonts',len(mapping),'compressed bytes',dest.stat().st_size,flush=True)
     (output/'FONT_REBUILD_REPORT.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

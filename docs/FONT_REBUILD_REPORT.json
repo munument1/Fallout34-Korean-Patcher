@@ -9,9 +9,9 @@
   "files": {
     "Interface/fonts_en.swf": {
       "source_sha256": "2a9499eef3ee02282625805579293e6d5b8a11be678476994e685e5bd013f099",
-      "result_sha256": "ae2147c5210d5d96fc5f47f2e2b646356dba662ee05a077d67708d7029f3af4f",
+      "result_sha256": "a8e7b609e9006aea621d5b5b11f026ee8be9fecd76baa62463947c03610d777e",
       "source_bytes": 2849542,
-      "result_bytes": 43315903,
+      "result_bytes": 43542601,
       "replaced_font_ids": {
         "3": "bold",
         "6": "regular",
@@ -44,6 +44,121 @@
         "unchanged_non_ascii_glyphs": true,
         "unchanged_other_fonts_and_non_font_tags": true,
         "in_game_verified": false
+      },
+      "hud_metrics_restoration": {
+        "source_commit": "eb398887d836c364ad72d52e9f5b06b7097a2f79",
+        "source_sha256": "2a9499eef3ee02282625805579293e6d5b8a11be678476994e685e5bd013f099",
+        "previous_sha256": "ae2147c5210d5d96fc5f47f2e2b646356dba662ee05a077d67708d7029f3af4f",
+        "faces": {
+          "7": {
+            "original_hangul_count": 2350,
+            "full_hangul_count": 11172,
+            "fallback_hangul_advance": 17200,
+            "ascii_changed": 85,
+            "hangul_advance_changed": 11172,
+            "hangul_scaled": 11172,
+            "horizontal_scale_range": [
+              0.7465753424657534,
+              1.0
+            ],
+            "label_advances": {
+              "HP": {
+                "original": 23040,
+                "before": 29140,
+                "after": 23040
+              },
+              "AP": {
+                "original": 22080,
+                "before": 26700,
+                "after": 22080
+              },
+              "방사능": {
+                "original": 52100,
+                "before": 58440,
+                "after": 52100
+              },
+              "RADS": {
+                "original": 43780,
+                "before": 54320,
+                "after": 43780
+              },
+              "+123": {
+                "original": 38920,
+                "before": 41400,
+                "after": 38920
+              },
+              "030": {
+                "original": 29400,
+                "before": 29400,
+                "after": 29400
+              },
+              "035": {
+                "original": 29400,
+                "before": 29400,
+                "after": 29400
+              }
+            },
+            "ascii_fingerprint": "e717c32cb4c65d009811cbb4d8cc58a90934acbedd460460171375f052c3622a",
+            "hangul_fingerprint": "1d6c58392a58c130e205b7731a89bc8c46561b8b075da6fa967cd13ab5b09884",
+            "kerning_sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7",
+            "vertical_metrics_hex": "044c00140410"
+          },
+          "8": {
+            "original_hangul_count": 2350,
+            "full_hangul_count": 11172,
+            "fallback_hangul_advance": 16120,
+            "ascii_changed": 95,
+            "hangul_advance_changed": 11172,
+            "hangul_scaled": 11172,
+            "horizontal_scale_range": [
+              0.7157894736842105,
+              1.0
+            ],
+            "label_advances": {
+              "HP": {
+                "original": 22840,
+                "before": 29160,
+                "after": 22840
+              },
+              "AP": {
+                "original": 21940,
+                "before": 26780,
+                "after": 21940
+              },
+              "방사능": {
+                "original": 48840,
+                "before": 56520,
+                "after": 48840
+              },
+              "RADS": {
+                "original": 43860,
+                "before": 54480,
+                "after": 43860
+              },
+              "+123": {
+                "original": 38660,
+                "before": 48320,
+                "after": 38660
+              },
+              "030": {
+                "original": 28860,
+                "before": 36240,
+                "after": 28860
+              },
+              "035": {
+                "original": 28860,
+                "before": 36240,
+                "after": 28860
+              }
+            },
+            "ascii_fingerprint": "409e875c4952ac84b2fa85cc8855e76b1511f1c67b7bcc1cadcd605a95b48c7c",
+            "hangul_fingerprint": "2b6429add43658f9666110ed58a689ceb3129ab0281702ea5fee162908b84a4b",
+            "kerning_sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7",
+            "vertical_metrics_hex": "044c00140410"
+          }
+        },
+        "in_game_verified": false,
+        "unchanged_unrelated_fonts_and_tags": true
       }
     },
     "Interface/fonts_console.swf": {
