@@ -1,0 +1,385 @@
+{
+  "schema": 2,
+  "scripts": {
+    "Scripts/F34CG/BlackjackQuest.pex": {
+      "source_sha256": "80519e1aebf8c924613e03d0adcf88f00b63f0263466cff09e6cfb85b810ed24",
+      "strings": [
+        {
+          "index": 199,
+          "before_sha256": "89a561e9777ce5b1d0c54818bb79c4092b211f85a3ce3466870f0987eafdb650",
+          "korean": "[카지노 게임] 블랙잭 화면을 열지 못했습니다 (Interface\\"
+        },
+        {
+          "index": 195,
+          "before_sha256": "c03d433f46648f6b9dc63924a4de04b73a9639cda90bb805fd688290c78643c1",
+          "korean": "[카지노 게임] 필요한 칩: "
+        },
+        {
+          "index": 196,
+          "before_sha256": "2e520754d5804ae8b5ae1b478504dd3c6de9fe162854d5cffbed3405ade07cae",
+          "korean": " (플레이하려면 칩이 필요합니다)."
+        }
+      ],
+      "archives": [
+        "F34_CasinoGames - Main.ba2"
+      ]
+    },
+    "Scripts/F34CG/CaravanQuest.pex": {
+      "source_sha256": "d2bb2774db8ef18d49d30e833e52bfc4e0d45c07549f471652541bc3016ace93",
+      "strings": [
+        {
+          "index": 248,
+          "before_sha256": "98d5e0558d623bfdc9337fa93cf2d7f36a8a5ff72003b1ce545228ea4ab8cbb2",
+          "korean": "[카지노 게임] 캐러밴 화면을 열지 못했습니다 (Interface\\"
+        },
+        {
+          "index": 325,
+          "before_sha256": "cd281ae14b1a13563a88b2df0526e39eb6f96c6bb380ef737de06a7817a5e929",
+          "korean": "[카지노 게임] 경기에서 기권했습니다."
+        }
+      ],
+      "archives": [
+        "F34_CasinoGames - Main.ba2"
+      ]
+    },
+    "Scripts/F34CG/RouletteQuest.pex": {
+      "source_sha256": "3474d526efe9a303562c5fd8db9e69622f9d4d4a056a608b1ecfd260f9688148",
+      "strings": [
+        {
+          "index": 122,
+          "before_sha256": "d9da1e41739d4b5808dd2abd85126718b9ec796cb8aad8015bdcdaac7c0cb3ea",
+          "korean": "[카지노 게임] 룰렛 화면을 열지 못했습니다 (Interface\\"
+        },
+        {
+          "index": 118,
+          "before_sha256": "c03d433f46648f6b9dc63924a4de04b73a9639cda90bb805fd688290c78643c1",
+          "korean": "[카지노 게임] 필요한 칩: "
+        },
+        {
+          "index": 119,
+          "before_sha256": "2e520754d5804ae8b5ae1b478504dd3c6de9fe162854d5cffbed3405ade07cae",
+          "korean": " (플레이하려면 칩이 필요합니다)."
+        }
+      ],
+      "archives": [
+        "F34_CasinoGames - Main.ba2"
+      ]
+    },
+    "Scripts/F34CG/SlotsQuest.pex": {
+      "source_sha256": "2a5c9b1c3df9a619dcb7006f1447703d7d4b82ebdc5fe9b061337ceea70b505e",
+      "strings": [
+        {
+          "index": 153,
+          "before_sha256": "40e10782dc7f11e9a769d1bf7d2a6bef112ec6f6ce7de87fcb032c8a035d8368",
+          "korean": "[카지노 게임] 슬롯머신 화면을 열지 못했습니다 (Interface\\"
+        },
+        {
+          "index": 151,
+          "before_sha256": "c03d433f46648f6b9dc63924a4de04b73a9639cda90bb805fd688290c78643c1",
+          "korean": "[카지노 게임] 필요한 칩: "
+        },
+        {
+          "index": 152,
+          "before_sha256": "c909996bb726140316109cb16a546f7a6f1477b5a7be2cedf7ae858cde2256a9",
+          "korean": " (보유: 0개)."
+        },
+        {
+          "index": 148,
+          "before_sha256": "b11d83ef61d7c28aafca59f31ebba27e1ca395a773465f4b07157c0ad369b682",
+          "korean": "이 기계에서 사용할 칩이 없습니다."
+        }
+      ],
+      "archives": [
+        "F34_CasinoGames - Main.ba2"
+      ]
+    },
+    "scripts/f34p/nvsslink.pex": {
+      "source_sha256": "4ff88836f847d764ecdc6a686b02c66640e7752eb652358696adff1054429c2c",
+      "strings": [
+        {
+          "index": 377,
+          "before_sha256": "8e4468ebfed187ff099d7bc90db58e1a63f5af355bfcd6d11836950498f87cf7",
+          "korean": "NVSS 퍽 수정: 이 게임에서 클래식 뉴 베가스 스킬 시스템이 실행 중이 아니거나 아직 설정되지 않았습니다."
+        }
+      ],
+      "archives": [
+        "F34_NVSS - Main.ba2"
+      ]
+    },
+    "scripts/f34s/atomicshopscript.pex": {
+      "source_sha256": "fb7607db07ccf47497e23a28927c25ced58096e0e01ad6eb05fa0f91857773fa",
+      "strings": [
+        {
+          "index": 141,
+          "before_sha256": "c25c0793bd6ba9c7adaebd56f0181757e730ab490fdfe15f72fd8c068d1ce1ab",
+          "korean": "아토믹 상점 단말기 화면을 불러오지 못했습니다. 대신 모드 설정 메뉴(MCM)의 아토믹 상점 페이지를 이용하세요."
+        },
+        {
+          "index": 317,
+          "before_sha256": "4a83f54b7ab9ec8bf36b053e87cbb186d056e4ebda0706bbcd7e72aa305ef8ec",
+          "korean": "먼저 Fallout 34의 정착지(폴아웃 3 또는 뉴 베가스) 안으로 들어가세요."
+        }
+      ],
+      "archives": [
+        "F34_Settlements - Main.ba2"
+      ]
+    },
+    "scripts/f34wb/benchquest.pex": {
+      "source_sha256": "d5207bf474526282233fd35422dea5b8368435aa939d95f5ac5a262383eb63be",
+      "strings": [
+        {
+          "index": 84,
+          "before_sha256": "eff8f7389b3ce1c360c4115c982741fcd6f59f5774dd187da2230406f1dfdfd1",
+          "korean": "파워 아머를 착용한 상태에서는 사용할 수 없습니다."
+        },
+        {
+          "index": 86,
+          "before_sha256": "588f11764bfad30d073068bed50e74b28a55ce16dcbf57651ced1220f8e0dc6f",
+          "korean": "전투 중에는 사용할 수 없습니다."
+        }
+      ],
+      "archives": [
+        "F34_Workbenches - Main.ba2"
+      ]
+    },
+    "scripts/f34/bootstrap.pex": {
+      "source_sha256": "5a5af6f9bbe498f398db87b6d31f3c190738d650bf8441788df7e540ca93178f",
+      "strings": [
+        {
+          "index": 69,
+          "before_sha256": "dd4adcc823ab42bea7831dcd9bc0b1b8351595003e5f1a2e8da728df145f0df9",
+          "korean": "수도 황무지"
+        }
+      ],
+      "archives": [
+        "Fallout34 - Main.ba2",
+        "FalloutNV34 - Main.ba2"
+      ]
+    },
+    "scripts/f34/casino.pex": {
+      "source_sha256": "5a6c2ff88aa5ff3e7dbc8deb917f88f968869d32103f7a099243b6c295c7fb6e",
+      "strings": [
+        {
+          "index": 77,
+          "before_sha256": "b11d83ef61d7c28aafca59f31ebba27e1ca395a773465f4b07157c0ad369b682",
+          "korean": "이 기계에서 사용할 칩이 없습니다."
+        },
+        {
+          "index": 79,
+          "before_sha256": "7dffb9d0b555478932aab0244a7afc3601bb4d5e226a072159f4f1577303fa05",
+          "korean": "플레이하려면 카지노 칩이 필요합니다."
+        },
+        {
+          "index": 111,
+          "before_sha256": "957ab82b0f7a813c2443ff2f7b26d6d47e2a00a2595b3beca66f5b2e6c45889c",
+          "korean": "칩이 모두 떨어졌습니다."
+        }
+      ],
+      "archives": [
+        "Fallout34 - Main.ba2",
+        "FalloutNV34 - Main.ba2"
+      ]
+    },
+    "scripts/f34/companionframework.pex": {
+      "source_sha256": "ce3044baad71312f33dc66bf5a1650370bf2afa9fb924195d30ca2fa4eef099e",
+      "strings": [
+        {
+          "index": 668,
+          "before_sha256": "c0482e883b046aa1584e9814958cba9a7ab0e9147f8065b2f491855bff9a7ab4",
+          "korean": "근처에서 아무것도 찾지 못했습니다."
+        }
+      ],
+      "archives": [
+        "Fallout34 - Main.ba2",
+        "FalloutNV34 - Main.ba2"
+      ]
+    },
+    "scripts/f34/debugactions.pex": {
+      "source_sha256": "12276f66916f8b168e5f3060424e0f14927b2002711951561ecaa1f44f820be4",
+      "strings": [
+        {
+          "index": 86,
+          "before_sha256": "4f642c7f65a1b7a435bad36e8e3aa4a1d64519f9ad57723478b29ab6e9902927",
+          "korean": "이 월드스페이스에 버티버드 마커가 없습니다."
+        },
+        {
+          "index": 174,
+          "before_sha256": "e282214daa8283510c7212fd607bfa48c7778452b745a3880670f803ad21b79b",
+          "korean": "로그 압축: Fallout 34 플러그인이 로드되지 않았습니다."
+        },
+        {
+          "index": 176,
+          "before_sha256": "26dc1bbb7825c9c15e678b6266c96d57603e19fd6c2c9cef1f5158c36509ad6c",
+          "korean": "로그 압축 중..."
+        },
+        {
+          "index": 178,
+          "before_sha256": "0d5ace50c9a033ca289760554b29a33e4f9c7c05bb0879392120ceb5edf5c452",
+          "korean": "로그 압축 완료: Fallout4.exe가 있는 게임 폴더에 F34_Debug_<date>_<time>.zip이 생성되었습니다."
+        },
+        {
+          "index": 179,
+          "before_sha256": "3d4bcb3898c5a7165de17dda9ab1b2a7918bcc0314810f4b963b77cec649d1a0",
+          "korean": "로그 압축 실패 - Fallout34.log를 확인하세요."
+        },
+        {
+          "index": 180,
+          "before_sha256": "b261687d673a446b5111afb9d76f7b8c15065649ffea76b75396c40f1d0ea7c1",
+          "korean": "로그 압축: Fallout34.dll의 응답이 없습니다."
+        },
+        {
+          "index": 181,
+          "before_sha256": "e88775214666e956517c96a666ae481aa4c2f2e8e7f6f06368cd87e36e072fd7",
+          "korean": "아직 로그를 압축 중입니다 - Fallout34.log를 확인하세요."
+        },
+        {
+          "index": 212,
+          "before_sha256": "8d77016f61c6f555485d1f8ed1cb6ce45b3b6325d9d073a027976776fc7c80ad",
+          "korean": "트랭퀼리티 레인 건너뛰기: Fallout34.esm이 설치되지 않았습니다."
+        },
+        {
+          "index": 214,
+          "before_sha256": "f27aa43729c0cf8866fd8841f65324b157b518235903fffb740706c451ac1ae0",
+          "korean": "트랭퀼리티 레인 건너뛰기: 퀘스트 MQ04를 찾지 못했습니다."
+        },
+        {
+          "index": 217,
+          "before_sha256": "2c9e4903fc08e1d08000f14f5fa90ac64d02a69f9b43bcc775a7a9e31433c7cd",
+          "korean": "트랭퀼리티 레인 건너뛰기: 이미 완료되었습니다."
+        },
+        {
+          "index": 221,
+          "before_sha256": "34b6f2a8eb69dac8950a18ea1f9d8b5ad485f23a9927735fcdb8dbb580827be4",
+          "korean": "트랭퀼리티 레인 건너뛰기: 볼트 112 또는 트랭퀼리티 레인 내부에서만 가능합니다."
+        },
+        {
+          "index": 229,
+          "before_sha256": "359960b0b022d25caa9189bf28eb2e6dff3f47cc0ddbc275f35ce8ccd23eeaa5",
+          "korean": "트랭퀼리티 레인 건너뛰기: 포드 컨테이너를 찾지 못했습니다. 변경 사항이 없습니다."
+        },
+        {
+          "index": 249,
+          "before_sha256": "4b3dbd026fef85a37ce2e9d14cce8e8059ef259e52e27881c1834f599f16265d",
+          "korean": "트랭퀼리티 레인을 건너뛰었습니다 (비상 안전장치 엔딩, 카르마 +300). 볼트 112의 아버지 포드 옆에서 깨어납니다."
+        }
+      ],
+      "archives": [
+        "Fallout34 - Main.ba2",
+        "FalloutNV34 - Main.ba2"
+      ]
+    },
+    "scripts/f34/nvstart.pex": {
+      "source_sha256": "ac488fb10bda764940214a27ab382c208d9c2584ea9a394b481bbdce2c138e39",
+      "strings": [
+        {
+          "index": 93,
+          "before_sha256": "fbbc5d32d18168a03ac456ca5bc889f4982b71380501d8361f81e5f336da974f",
+          "korean": "F34NVSTART: 뉴 베가스 인트로를 실행하지 않은 상태에서 시작 - 인트로 처리 완료"
+        }
+      ],
+      "archives": [
+        "Fallout34_2 - Main.ba2",
+        "FalloutNV34 - Main.ba2"
+      ]
+    },
+    "scripts/f34/options.pex": {
+      "source_sha256": "40e70ce68e5e8b901627c143a1526efdf2362d171b2180ae848c0baa69dcdafc",
+      "strings": [
+        {
+          "index": 200,
+          "before_sha256": "5941558f6c981abb9720c74205760741d71d7ffd7f33e09d4cc0d0e659a08366",
+          "korean": "5배속 활성화 (F4)"
+        }
+      ],
+      "archives": [
+        "Fallout34_2 - Main.ba2",
+        "FalloutNV34 - Main.ba2"
+      ]
+    },
+    "scripts/f34/postgame.pex": {
+      "source_sha256": "5560fa0d418508781d96242392867f9919290e7ee6cec9330ce8f12c3e1f0db4",
+      "strings": [
+        {
+          "index": 114,
+          "before_sha256": "53af77ca9a46cf9de185c14aaf8cb5db8417bb1defc607100802aeb5db3f2b38",
+          "korean": "모하비의 이야기는 계속됩니다."
+        }
+      ],
+      "archives": [
+        "Fallout34_2 - Main.ba2",
+        "FalloutNV34 - Main.ba2"
+      ]
+    },
+    "scripts/f34/worldtour.pex": {
+      "source_sha256": "4c7e6f490b4c6e875dcf4926ee11017db8949a506f357c2a815edbda932a489a",
+      "strings": [
+        {
+          "index": 134,
+          "before_sha256": "975832373951dd14c8bb13292678f09d3d6dc51c59b63f3620430ef064b4fe6e",
+          "korean": "모든 황무지를 방문했습니다."
+        }
+      ],
+      "archives": [
+        "Fallout34_2 - Main.ba2",
+        "FalloutNV34 - Main.ba2"
+      ]
+    },
+    "scripts/f3/dlc02montgomeryscript.pex": {
+      "source_sha256": "9fb3505af5bae16cee402187961cedcb29dbe5f31aebcc3718efc0e39ca686be",
+      "strings": [
+        {
+          "index": 210,
+          "before_sha256": "8045fac75ae967ccaadd1285130e1ecd237fb392c456dc8d7050804fdc321383",
+          "korean": "슬라이드쇼 건너뛰기 (F3)"
+        }
+      ],
+      "archives": [
+        "Fallout34_2 - Main.ba2"
+      ]
+    },
+    "scripts/fnv/nvdlc02narratorscript.pex": {
+      "source_sha256": "26e423ca393e2daf45bef82d8984a8ad9f0a8599be2328400d1084de85d069ec",
+      "strings": [
+        {
+          "index": 622,
+          "before_sha256": "8045fac75ae967ccaadd1285130e1ecd237fb392c456dc8d7050804fdc321383",
+          "korean": "슬라이드쇼 건너뛰기 (F3)"
+        }
+      ],
+      "archives": [
+        "FalloutNV34_2 - Main.ba2"
+      ]
+    },
+    "scripts/f34mp/controller.pex": {
+      "source_sha256": "1e5e05344315f9e1393faed8767191a1d3ee53c9cc87c16e91041d0033e6fad7",
+      "strings": [
+        {
+          "index": 210,
+          "before_sha256": "06874b73ab7cb3ffb9258e238ba4d98cdcc4f326c5e30a51c010384dd853e520",
+          "korean": "순찰대는 모하비의 야외에서만 활동합니다. 설정을 활성화하면 수도 황무지에서도 활동합니다."
+        },
+        {
+          "index": 211,
+          "before_sha256": "6d9a343e9a44455095b4dfbbaa58b6a988862f10ac663376c23874ed85643725",
+          "korean": "현재 순찰대를 배치할 수 없습니다. 모든 순찰 슬롯이 사용 중이거나 65~200m 거리의 시야 밖 경로가 없습니다. 조금 이동한 뒤 다시 시도하세요."
+        },
+        {
+          "index": 213,
+          "before_sha256": "179e880768402003f04570ebf235b9bace2a7d1b4833d21563284b33c8b3938e",
+          "korean": "순찰대: 당신이 있는 방향으로 순찰대가 출발했습니다."
+        },
+        {
+          "index": 425,
+          "before_sha256": "e4567dd26b5c4f81ed4fdeb0b79744b307d7ab312fdab1ad447a9d0c4b200808",
+          "korean": "모든 순찰대를 제거했습니다. 삭제하려면 지금 저장한 뒤 F34_MojavePatrols.esp를 비활성화하세요."
+        },
+        {
+          "index": 430,
+          "before_sha256": "e0a9daf61f09e581c9704ee942a4c44d34e2463c638c5741b5e53a2f8319d11d",
+          "korean": "모하비 순찰대(Fallout 34)에서 엔클레이브 버티버드를 제거했습니다."
+        }
+      ],
+      "archives": []
+    }
+  }
+}
