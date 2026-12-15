@@ -13,6 +13,17 @@ from restore_fo4_hud_metrics import (ASCII, HANGUL, FACES, Bits, Writer, face,
 
 
 class HudMetricsTests(unittest.TestCase):
+    def test_rads_label_fits_original_hud_width(self):
+        assets = ROOT / 'assets/fo4_korean'
+        lines = (assets / 'Interface/Translate_en.txt').read_text('utf-16').splitlines()
+        self.assertEqual([line for line in lines if line.startswith('$RADS\t')],
+                         ['$RADS\t\ub77c\ub4dc'])
+        _, tags = read_swf(assets / 'Interface/fonts_en.swf')
+        for fid in FACES:
+            font = face(tags, fid)
+            self.assertLessEqual(label_width(font, '\ub77c\ub4dc'),
+                                 label_width(font, 'RADS'))
+
     def test_signed_rect(self):
         for values in [(-13, 1000, -400, 15), (0, 0, 0, 0), (-50, 55, -30, 80)]:
             self.assertEqual(read_rect(write_rect(values)), values)

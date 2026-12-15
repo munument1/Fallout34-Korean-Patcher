@@ -78,3 +78,7 @@ Full reference-install rebuild completed with REVIEW_REQUIRED. All 75 tests pass
 | FalloutNV34.esm | 221,477 | 18,902 |
 
 All 6,024 selected optional-plugin fields still match; 4,457 / 4,473 Atomic Shop names and 178 casino SWF strings remain applied. Main 0.9.213 delta: 4,980 mappings. A successful structural build does not establish in-game compatibility.
+
+## In-game HUD follow-up (2026-12-15)
+
+HeadlessHarness 0.3.0 on Fallout 4 1.11.240.0, 2560x1440, separate MO2 profile: launch, FO3 Megaton and FNV Atomic Wrangler cell loading, Korean object/NPC names, Pip-Boy, HP/AP, quest notifications and a localized Papyrus startup notification were verified. The initial Korean radiation label was visibly clipped. The sole translation key `$RADS` in the bundled UTF-16LE `Interface/Translate_en.txt` was shortened to the Korean radiation unit (rad). Both font faces fit inside the original RADS advance. Captured real HUD frames show +7 and +25 with the complete Korean label and radiation icon. No HUDMenu.swf, fonts or game plugins were changed by this follow-up. All 76 automated tests passed. Full casino UI, terminal body, dialogue, Atomic Shop, workbench, other resolutions and alternative HUDs remain unverified. Classic New Vegas Skill System's own English level-up UI is outside this fix.
