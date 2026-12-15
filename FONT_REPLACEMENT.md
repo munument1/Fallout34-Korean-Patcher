@@ -37,6 +37,12 @@
 
 ## 재현 절차 (개발자)
 
+### HUD HP/AP/방사능 글자 잘림 수정 후보
+
+`fonts_en.swf`의 Roboto Condensed 일반체/굵은체(FontID 7·8)를 교체 전 번들과 대조합니다. 출력 가능한 ASCII 95자는 기존 모양·advance·경계를 복원하고, 현대 한글 11,172자는 Noto 윤곽을 유지하면서 가로 방향만 기존 한글 advance와 우측 경계에 맞춥니다. 원본에 없던 한글은 원본 한글 advance 중앙값을 사용합니다. 관련 커닝만 원본으로 복원하며 다른 폰트, 터미널, 비폰트 태그, 수직 메트릭은 유지합니다.
+
+전체 Git 이력에서 `python tools/restore_fo4_hud_metrics.py`로 재현하고 `python -m unittest discover -s tests -p 'test_hud*.py' -v`로 검사합니다. `docs/FONT_REBUILD_REPORT.json`에 HP/AP/방사능 및 숫자 advance 전후 비교와 지문을 기록합니다. **실제 HUD 잘림 해소 여부는 인게임 검증 전까지 미확정**입니다.
+
 ### 단말기 해킹 응답란 잘림 수정
 
 `Interface/fonts_en.swf`의 FontID 6 (`Share-TechMono`)에서 Noto로 바뀐 영문·기호가 가변폭이 되어 해킹 화면의 고정 문자 격자와 맞지 않았습니다. 교체 전에는 출력 가능한 ASCII 95자(U+0020–U+007E)의 advance가 모두 11,060(DefineFont3 단위)이었지만, 교체 후에는 `i` 5,640, `W` 17,980 등으로 달라졌습니다. 이 변화는 오른쪽 응답란 잘림의 유력한 원인입니다.
