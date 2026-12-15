@@ -224,9 +224,9 @@ def _translate_bundles(source: Path, dest: Path, translations: dict):
 
 
 def _translate_items(source: Path, dest: Path, rows: list[dict]):
-    translations = {str(row['id']): row for row in rows}
+    translations = {(str(row['id']), row['category'], row['type'], row['before_sha256']): row for row in rows}
     if len(translations) != len(rows):
-        raise ValueError('Duplicate Atomic Shop item ID')
+        raise ValueError('Duplicate Atomic Shop item identity')
     original = source.read_bytes()
     # Generated names can contain C1 controls from a Latin-1/UTF-8 mix-up;
     # only LF is a row separator, not Python's broader splitlines set.
@@ -245,9 +245,8 @@ def _translate_items(source: Path, dest: Path, rows: list[dict]):
                 unmatched += 1
             result.append(content + ending)
             continue
-        row = translations.get(parts[0])
-        if (row and parts[1] == row['category'] and parts[2] == row['type'] and
-                hashlib.sha256(parts[6].encode('utf8')).hexdigest() == row['before_sha256']):
+        row = translations.get((parts[0], parts[1], parts[2], hashlib.sha256(parts[6].encode('utf8')).hexdigest()))
+        if row:
             parts[6] = row['korean']
             replaced += 1
         elif parts[6] and not any('\uac00' <= c <= '\ud7a3' for c in parts[6]):

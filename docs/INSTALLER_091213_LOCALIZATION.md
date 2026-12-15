@@ -1,4 +1,4 @@
-﻿# Fallout34 0.9.213 compatibility and localization audit
+# Fallout34 0.9.213 compatibility and localization audit
 
 Reference: user-owned Fallout34 0.9.213 installation, 2026-12-15. No converted game assets are included in the repository.
 
@@ -27,3 +27,7 @@ The 70-test regression suite passed. The prior HUD fix (HP/AP/방사능 and orig
 
 Other installations may have different generated FormIDs or master lists. Translation requires matching field hashes and record identity; mismatches are preserved and reported. Settlement names additionally retain the legacy EditorID-based path. Do not interpret the report as a complete translation or a guarantee of in-game compatibility.
 
+
+## Follow-up text reuse pass
+
+An additional 3,234 ESM fields (FO3 776; FNV 2,458) were matched against existing translations using constrained formatting variants and structurally verified New Vegas text pairs. This brings the 0.9.213 ESM delta to 4,381 fields. Another 346 Atomic Shop names reuse unambiguous existing translations. Previous catalog variants are retained with ID/category/type/text-hash matching. The remaining preliminary ESM candidates number 613 FO3 and 710 FNV; 3,166 catalog names remain outside the selected mappings. The 70-test regression suite passed again. These follow-up mappings have not undergone a fresh full output or in-game validation.

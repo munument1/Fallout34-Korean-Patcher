@@ -9287,5 +9287,2427 @@
     "type": "Food",
     "before_sha256": "7d80cfc04f574ec4d110a6bb08e0941f99aa5f1ff7f561c66b86d16556fd9a29",
     "korean": "통 선인장"
+  },
+  {
+    "id": 1347,
+    "category": "FO3",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 1369,
+    "category": "FO3",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 1377,
+    "category": "FO3",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 1426,
+    "category": "FO3",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 1427,
+    "category": "FO3",
+    "type": "Walls",
+    "before_sha256": "406fdfb928b3bdcbf4480bef70670ea6d207cab52e681fcb6fb2dae4ae908cc2",
+    "korean": "나무 게이트"
+  },
+  {
+    "id": 1499,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "afdc8f13195fa282a713204966fb7acaba203e76c424baacfe7484c28cfed2d6",
+    "korean": "침대"
+  },
+  {
+    "id": 1503,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1504,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1505,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1508,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1509,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1510,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 1512,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 1514,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 1515,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 1518,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 1522,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 1524,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 1525,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 1526,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 1532,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 1538,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "59a286a9bbb686814b08ffc09917162dd03cafd0f90982a7d37abbbd809a9e7e",
+    "korean": "부스"
+  },
+  {
+    "id": 1539,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "59a286a9bbb686814b08ffc09917162dd03cafd0f90982a7d37abbbd809a9e7e",
+    "korean": "부스"
+  },
+  {
+    "id": 1540,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "59a286a9bbb686814b08ffc09917162dd03cafd0f90982a7d37abbbd809a9e7e",
+    "korean": "부스"
+  },
+  {
+    "id": 1541,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "59a286a9bbb686814b08ffc09917162dd03cafd0f90982a7d37abbbd809a9e7e",
+    "korean": "부스"
+  },
+  {
+    "id": 1551,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1552,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1581,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "0a6bb8b01de1015655303abd99d3e33a2eeb857b9db1979a9414074b6750c8f8",
+    "korean": "포드"
+  },
+  {
+    "id": 1582,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 1583,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 1584,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 1585,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 1588,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "7a434b6add9f83bd7e7f355eaa5bfd5eafdfb668bac90705c73d8a46c0f91b78",
+    "korean": "함선 침대"
+  },
+  {
+    "id": 1590,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1591,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "7f75c098efa54e8d0d654bbb5bfefb231cbe2b7791ca0fc4c2b9625ea9a50d93",
+    "korean": "그루터기"
+  },
+  {
+    "id": 1592,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "21e49eb2b299c9f7503a1236ecc80e1c51dd9e07989a3c12283df174067cc1aa",
+    "korean": "일지"
+  },
+  {
+    "id": 1594,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "6dbab06de374a81931530a01ed23d73b3474a5deca5c4828ca7f6511724400bc",
+    "korean": "옥좌"
+  },
+  {
+    "id": 1610,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "8a32dfd1102469e3bce0c30fac4d2f1be380d3727f1bd90b253a9f122446801f",
+    "korean": "변소"
+  },
+  {
+    "id": 1647,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "ecd101fcb0c821c808a538653b69fba082cddc65d8aa8ca1832d7b4d58303375",
+    "korean": "박살 난 의자"
+  },
+  {
+    "id": 1648,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "ecd101fcb0c821c808a538653b69fba082cddc65d8aa8ca1832d7b4d58303375",
+    "korean": "박살 난 의자"
+  },
+  {
+    "id": 1650,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 1656,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "657e80b5a1eaaa69bfee9cbab263f7f72bc4047f6f67f44b7f216bc3daf8475b",
+    "korean": "식사용 의자"
+  },
+  {
+    "id": 1657,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "657e80b5a1eaaa69bfee9cbab263f7f72bc4047f6f67f44b7f216bc3daf8475b",
+    "korean": "식사용 의자"
+  },
+  {
+    "id": 1659,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "657e80b5a1eaaa69bfee9cbab263f7f72bc4047f6f67f44b7f216bc3daf8475b",
+    "korean": "식사용 의자"
+  },
+  {
+    "id": 1666,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1668,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1669,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1681,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 1682,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 1683,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 1685,
+    "category": "FO3",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 1688,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "d3af833550dbf89d5e2985c3eae0f71bb9fd7c1d6d1f6b623240b13e2b44263e",
+    "korean": "개미 알 더미"
+  },
+  {
+    "id": 1689,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "d3af833550dbf89d5e2985c3eae0f71bb9fd7c1d6d1f6b623240b13e2b44263e",
+    "korean": "개미 알 더미"
+  },
+  {
+    "id": 1690,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "d3af833550dbf89d5e2985c3eae0f71bb9fd7c1d6d1f6b623240b13e2b44263e",
+    "korean": "개미 알 더미"
+  },
+  {
+    "id": 1691,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "d3af833550dbf89d5e2985c3eae0f71bb9fd7c1d6d1f6b623240b13e2b44263e",
+    "korean": "개미 알 더미"
+  },
+  {
+    "id": 1692,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "d3af833550dbf89d5e2985c3eae0f71bb9fd7c1d6d1f6b623240b13e2b44263e",
+    "korean": "개미 알 더미"
+  },
+  {
+    "id": 1693,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "d3af833550dbf89d5e2985c3eae0f71bb9fd7c1d6d1f6b623240b13e2b44263e",
+    "korean": "개미 알 더미"
+  },
+  {
+    "id": 1694,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 1695,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 1696,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 1697,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 1698,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 1699,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 1700,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 1701,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 1702,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "887bbc592258d2a1cb2e8404b2ef8fec40b81cddf2b3f1be6339c9062e9d7c2d",
+    "korean": "분토"
+  },
+  {
+    "id": 1703,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "887bbc592258d2a1cb2e8404b2ef8fec40b81cddf2b3f1be6339c9062e9d7c2d",
+    "korean": "분토"
+  },
+  {
+    "id": 1704,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "887bbc592258d2a1cb2e8404b2ef8fec40b81cddf2b3f1be6339c9062e9d7c2d",
+    "korean": "분토"
+  },
+  {
+    "id": 1705,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "d64657bdde73ee36c7e94f6e13f06035ce0ee121b75752a177a29c03ed09fc83",
+    "korean": "금전 출납기"
+  },
+  {
+    "id": 1712,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "37b8718a5d04b35eb14ea7d2ef70f84420e58a32a092defb403a6355918ca8df",
+    "korean": "인디언 오토바이"
+  },
+  {
+    "id": 1713,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 1714,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "9b11aa223187919bb67511342bf657465c35458df5dd16bb04928e560b3d6467",
+    "korean": "골동품 누카콜라 냉장고 저금통"
+  },
+  {
+    "id": 1715,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "d7b0c2273494552dc2974064dab6a2cdcb2d57130d0981fbc0614bfddeb13dd0",
+    "korean": "오래된 누카-콜라 냉장고"
+  },
+  {
+    "id": 1716,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "bb489680ebc16edd28b5de5f25268fb9a2a696f38b26883213a9efbbda1dd71f",
+    "korean": "서류 가방"
+  },
+  {
+    "id": 1717,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "18c9b86509cc396a4df069fbf8c8592c1ed2ac698eb2cffe7ef92ec57845dfb1",
+    "korean": "세단"
+  },
+  {
+    "id": 1718,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "bc19752b8f4936a5d28f8c0f7262d4b6b91f2535e47d0133e9789f90249be34e",
+    "korean": "스포츠카"
+  },
+  {
+    "id": 1719,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "09de87bf1d124b7cea17f96681af63890ba09a8f350d6dd2f16987d5f7398b4c",
+    "korean": "스마트카"
+  },
+  {
+    "id": 1720,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "ef90fcddc4f05f0101c43667f9a898edb9da4511f88883b553c5a140137456f0",
+    "korean": "상자"
+  },
+  {
+    "id": 1721,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "99c6d42ec423404c91d78d36ace40826b60c188a9a51414d765278e3ea76446d",
+    "korean": "엔진 블록"
+  },
+  {
+    "id": 1722,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "c6eb13e9f8aba3c9f82a720ae82750a81cffc82bc95e01ae9e5879f2fbc4b3b2",
+    "korean": "팩스기"
+  },
+  {
+    "id": 1723,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "aa06dfc6f84ac3aa8d1bc7dd3c35a7a8bb3ef008e590bf10fc9cb8c5efcd4dd4",
+    "korean": "비디오 게임"
+  },
+  {
+    "id": 1724,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "28a5edc26d850d2273fbd53c21704e80cd9480e1f71cea0b0cee92117e977e47",
+    "korean": "바비큐 그릴"
+  },
+  {
+    "id": 1727,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "46bb10c9866364195ac203016ee46f88ed475cd531e03065a55cc1db69fe63dc",
+    "korean": "제어 패널"
+  },
+  {
+    "id": 1728,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f48889357806eadf93e3d63916610106af87e65c8cf76238ad0d5ca251eaf29b",
+    "korean": "시체"
+  },
+  {
+    "id": 1729,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f48889357806eadf93e3d63916610106af87e65c8cf76238ad0d5ca251eaf29b",
+    "korean": "시체"
+  },
+  {
+    "id": 1730,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f48889357806eadf93e3d63916610106af87e65c8cf76238ad0d5ca251eaf29b",
+    "korean": "시체"
+  },
+  {
+    "id": 1731,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f48889357806eadf93e3d63916610106af87e65c8cf76238ad0d5ca251eaf29b",
+    "korean": "시체"
+  },
+  {
+    "id": 1732,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f48889357806eadf93e3d63916610106af87e65c8cf76238ad0d5ca251eaf29b",
+    "korean": "시체"
+  },
+  {
+    "id": 1733,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f48889357806eadf93e3d63916610106af87e65c8cf76238ad0d5ca251eaf29b",
+    "korean": "시체"
+  },
+  {
+    "id": 1734,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 1735,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "5d37d431109d86e6263ddb26b4a3f4b50bb0d99c1084dcc560dcafb59e324fc0",
+    "korean": "사물함"
+  },
+  {
+    "id": 1736,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "6978f1a7961aa34657488513f36ac876ca9b1c8acadc5459f0b3239f4c03749c",
+    "korean": "엔클레이브 보관 상자"
+  },
+  {
+    "id": 1737,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "56f6e2fa3d53807b8f6a784c24736e861c1dd291b7695a3918281a53324b2e30",
+    "korean": "존의 보물 상자"
+  },
+  {
+    "id": 1738,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "c95e9e615755693de83598d020749ff313e9ca928fd9a519759db10ede8c275a",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 1739,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "c95e9e615755693de83598d020749ff313e9ca928fd9a519759db10ede8c275a",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 1740,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "c95e9e615755693de83598d020749ff313e9ca928fd9a519759db10ede8c275a",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 1741,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "c95e9e615755693de83598d020749ff313e9ca928fd9a519759db10ede8c275a",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 1742,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "8dbda1e8f2b13905231ddebf4c1cd53bb83114e6d1a9642fa4d786ee46444cd8",
+    "korean": "쓰레기통"
+  },
+  {
+    "id": 1743,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "9a762780b3df51897846515512244165d6b93250305f6861c6342c876fc9e34c",
+    "korean": "집 모형"
+  },
+  {
+    "id": 1744,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 1745,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "60aa45705461cc0c4ec60bf65c4187467a7528d0b37b8a4f0753c7eafcfbab72",
+    "korean": "링거 스탠드"
+  },
+  {
+    "id": 1746,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "559493a2a3337bcb54beae7aabe95d3ac75894e14f5e6007fb20f832d4ed30e2",
+    "korean": "잔디깎이"
+  },
+  {
+    "id": 1747,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "0c3e2c8606b0c3da4a71ffff56bc4e44575eed3b4d89fe35d097991fee8a357e",
+    "korean": "L.O.B. 엔터프라이즈 보안 케이스"
+  },
+  {
+    "id": 1749,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "4f9f0dabcd26ae53ecb47f632b5fc4d82f35d4110e2b0fb1a3bad7fce0c5a898",
+    "korean": "금고"
+  },
+  {
+    "id": 1750,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "8dbda1e8f2b13905231ddebf4c1cd53bb83114e6d1a9642fa4d786ee46444cd8",
+    "korean": "쓰레기통"
+  },
+  {
+    "id": 1751,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "0a461c04dcd183342f4566924eefeb9c4e622da8e715a263efc43d516ceef651",
+    "korean": "우체통"
+  },
+  {
+    "id": 1752,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "0a461c04dcd183342f4566924eefeb9c4e622da8e715a263efc43d516ceef651",
+    "korean": "우체통"
+  },
+  {
+    "id": 1753,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "73b1e03717ae5b2bb9354c9c429e612edb4184cbb3f9dc84618da14395b47dc9",
+    "korean": "우편함"
+  },
+  {
+    "id": 1754,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "c48b695a8d9034496b6215e85835d5ff4fa48e44de96ca1e61072af3419ea753",
+    "korean": "금고"
+  },
+  {
+    "id": 1755,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "735560e74e4c0bf1a5e1dcd11f460e5fa4f6526167ca8a9a35018ffd19f2f379",
+    "korean": "마이얼럭 알 더미"
+  },
+  {
+    "id": 1756,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "735560e74e4c0bf1a5e1dcd11f460e5fa4f6526167ca8a9a35018ffd19f2f379",
+    "korean": "마이얼럭 알 더미"
+  },
+  {
+    "id": 1757,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "735560e74e4c0bf1a5e1dcd11f460e5fa4f6526167ca8a9a35018ffd19f2f379",
+    "korean": "마이얼럭 알 더미"
+  },
+  {
+    "id": 1758,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "735560e74e4c0bf1a5e1dcd11f460e5fa4f6526167ca8a9a35018ffd19f2f379",
+    "korean": "마이얼럭 알 더미"
+  },
+  {
+    "id": 1759,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "735560e74e4c0bf1a5e1dcd11f460e5fa4f6526167ca8a9a35018ffd19f2f379",
+    "korean": "마이얼럭 알 더미"
+  },
+  {
+    "id": 1760,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "735560e74e4c0bf1a5e1dcd11f460e5fa4f6526167ca8a9a35018ffd19f2f379",
+    "korean": "마이얼럭 알 더미"
+  },
+  {
+    "id": 1761,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "dc0a63011fad993cb782be420d74419e21f69ecca72b14519e6799a88572093c",
+    "korean": "마이얼럭 알"
+  },
+  {
+    "id": 1762,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "8bec716a1edd6c4535733f45371edcd528144facb940ea5cd04616afc9ffd83e",
+    "korean": "총기 보관함"
+  },
+  {
+    "id": 1763,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "02f318663fa2e0eb84e88886dcbe8b8df008fa18092519fb73046c14ff101d20",
+    "korean": "쓰레기통"
+  },
+  {
+    "id": 1764,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "f3c274cca2d199ab01e739206a109d224e4d2dad10fea07ba66f103929807765",
+    "korean": "그레이디의 소화전"
+  },
+  {
+    "id": 1765,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "672739c6934254510c5ce69a5e199b366c389f64ed96968441cc737bc69cf3ed",
+    "korean": "검 진열장"
+  },
+  {
+    "id": 1768,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "97527f7b7fc38000c6187c0d4e275d0a367e6f085ee9ce05b7650c16f97bc663",
+    "korean": "버튼의 보급소 책상"
+  },
+  {
+    "id": 1769,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "a9a21a1eec49a796369cd11b9868103ddccce5b2623f4edb8395ffd050e8b77a",
+    "korean": "복원용 물품"
+  },
+  {
+    "id": 1770,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "558f6f249227f1ad9cc14dbad9e70c4040e98851378386c7999fd58ed91c8012",
+    "korean": "개인 보관함"
+  },
+  {
+    "id": 1771,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "4f9f0dabcd26ae53ecb47f632b5fc4d82f35d4110e2b0fb1a3bad7fce0c5a898",
+    "korean": "금고"
+  },
+  {
+    "id": 1772,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "6fac93bbdcd40e78b3f8e02d5b7f0f40661d811a085ba03aaa4c5d0b41fabfd2",
+    "korean": "자동판매기"
+  },
+  {
+    "id": 1773,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "47e7bdb23fe49a33a968b3fdfb149e7fad8549c1cca582240b9e668de764ddeb",
+    "korean": "오븐"
+  },
+  {
+    "id": 1774,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "47e7bdb23fe49a33a968b3fdfb149e7fad8549c1cca582240b9e668de764ddeb",
+    "korean": "오븐"
+  },
+  {
+    "id": 1775,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "512fd3c6042cd1d9150d46fa59b5911a1f97b8275d73eb0a841daa31e93bd349",
+    "korean": "상자"
+  },
+  {
+    "id": 1776,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "9c8177ca46921dff485a996a30be8b738796c409052c58ccd5cee30b964f1d1b",
+    "korean": "노동자의 공구 상자"
+  },
+  {
+    "id": 1777,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "937edaa8fb998de57f2880b6fdab01024ca1326fdaed1683e1bc381a569fa6f5",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 1780,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "8dbda1e8f2b13905231ddebf4c1cd53bb83114e6d1a9642fa4d786ee46444cd8",
+    "korean": "쓰레기통"
+  },
+  {
+    "id": 1781,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "5d37d431109d86e6263ddb26b4a3f4b50bb0d99c1084dcc560dcafb59e324fc0",
+    "korean": "사물함"
+  },
+  {
+    "id": 1782,
+    "category": "FO3",
+    "type": "Storage",
+    "before_sha256": "caaf4476c28f4c358da0b40d85f6a975b37efcda406c5c924f00889f8190e041",
+    "korean": "구급상자"
+  },
+  {
+    "id": 1981,
+    "category": "FO3",
+    "type": "Decor",
+    "before_sha256": "4a22c912f2f6aefd22c11f62c0d633aaadce650fc571096bed4016052e4167ac",
+    "korean": "가든 노움"
+  },
+  {
+    "id": 2225,
+    "category": "FO3",
+    "type": "Junk",
+    "before_sha256": "cfdced0c8ff8ef4a2f9e867a80969c035dc35b360a7eb45270a8943b4d7291c6",
+    "korean": "대걸레"
+  },
+  {
+    "id": 2876,
+    "category": "FO3",
+    "type": "Vehicles",
+    "before_sha256": "530dd2b341c9860b87ba56e3f0fa08f6672ab1dc4b402430149329716f66818d",
+    "korean": "버티버드"
+  },
+  {
+    "id": 4237,
+    "category": "FNV",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 4238,
+    "category": "FNV",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 4259,
+    "category": "FNV",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 4286,
+    "category": "FNV",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 4297,
+    "category": "FNV",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 4300,
+    "category": "FNV",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 4337,
+    "category": "FNV",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 4476,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "afdc8f13195fa282a713204966fb7acaba203e76c424baacfe7484c28cfed2d6",
+    "korean": "침대"
+  },
+  {
+    "id": 4480,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4481,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4484,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4486,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 4487,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 4489,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 4490,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 4492,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 4498,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4499,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4500,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4507,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "59a286a9bbb686814b08ffc09917162dd03cafd0f90982a7d37abbbd809a9e7e",
+    "korean": "부스"
+  },
+  {
+    "id": 4530,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4531,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4536,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "da18c0dbb7e6543282067e29a25b58cc0d0d9a3819fc8af82c9ba00a3cc031a9",
+    "korean": "고모라 침대"
+  },
+  {
+    "id": 4537,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "bb5bb45bc3ecfb93d488695ec0b8693e75bfc293bf6cfc30a9858491069e5140",
+    "korean": "쿠션"
+  },
+  {
+    "id": 4538,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "bb5bb45bc3ecfb93d488695ec0b8693e75bfc293bf6cfc30a9858491069e5140",
+    "korean": "쿠션"
+  },
+  {
+    "id": 4550,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4556,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4562,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 4563,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 4564,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4565,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4576,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4577,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4580,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "59e4518d3bf63f6b113e46fa23a8c563641e9019d92ed55e09a0c23684ecfeca",
+    "korean": "시저의 왕좌"
+  },
+  {
+    "id": 4595,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4596,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4597,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4598,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4599,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "7f75c098efa54e8d0d654bbb5bfefb231cbe2b7791ca0fc4c2b9625ea9a50d93",
+    "korean": "그루터기"
+  },
+  {
+    "id": 4600,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "21e49eb2b299c9f7503a1236ecc80e1c51dd9e07989a3c12283df174067cc1aa",
+    "korean": "일지"
+  },
+  {
+    "id": 4617,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "8a32dfd1102469e3bce0c30fac4d2f1be380d3727f1bd90b253a9f122446801f",
+    "korean": "변소"
+  },
+  {
+    "id": 8704,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "3b3e537b76c43d2b61572f799e853f21a071872c1138d29ac58981f741a36145",
+    "korean": "탄약 제조대"
+  },
+  {
+    "id": 4620,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "a3b2d2e45cb038e946ccc9a9e1c26d7049391ce9facdb19b1dadcbae2629a574",
+    "korean": "렙콘 \"O\" 의자"
+  },
+  {
+    "id": 4655,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "1dbc3ddb7320b7fe39dde6d2bf4a9b3c631691dfb350d23aa7b590524b09d6d6",
+    "korean": "의자"
+  },
+  {
+    "id": 4658,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "ecd101fcb0c821c808a538653b69fba082cddc65d8aa8ca1832d7b4d58303375",
+    "korean": "박살 난 의자"
+  },
+  {
+    "id": 4660,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f56648cd7573460b58fb9642f7e660b6d095ef1e7235f65464f6a3df763728de",
+    "korean": "의자"
+  },
+  {
+    "id": 4666,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "657e80b5a1eaaa69bfee9cbab263f7f72bc4047f6f67f44b7f216bc3daf8475b",
+    "korean": "식사용 의자"
+  },
+  {
+    "id": 4667,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "657e80b5a1eaaa69bfee9cbab263f7f72bc4047f6f67f44b7f216bc3daf8475b",
+    "korean": "식사용 의자"
+  },
+  {
+    "id": 4668,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "657e80b5a1eaaa69bfee9cbab263f7f72bc4047f6f67f44b7f216bc3daf8475b",
+    "korean": "식사용 의자"
+  },
+  {
+    "id": 4673,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4675,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 4684,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "96e6fdfac057093621058eeb1a78a9df93253b6e8c9b6eaeb95ffc9514f05824",
+    "korean": "라운지 의자"
+  },
+  {
+    "id": 4687,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 4688,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 4691,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 4693,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "16535724d65e9f0b0086a5b2fcc7a1b1fa0ecf7843e7a052b71308b664da22ab",
+    "korean": "파파 칸의 왕좌"
+  },
+  {
+    "id": 8705,
+    "category": "FNV",
+    "type": "Furniture",
+    "before_sha256": "a4e733eebdd37c3ad6d3a0edc6fab8d8efd4487598fa42ec8cd1ee3e119914e3",
+    "korean": "작업대"
+  },
+  {
+    "id": 4696,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "d3af833550dbf89d5e2985c3eae0f71bb9fd7c1d6d1f6b623240b13e2b44263e",
+    "korean": "개미 알 더미"
+  },
+  {
+    "id": 4697,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "d3af833550dbf89d5e2985c3eae0f71bb9fd7c1d6d1f6b623240b13e2b44263e",
+    "korean": "개미 알 더미"
+  },
+  {
+    "id": 4698,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "d3af833550dbf89d5e2985c3eae0f71bb9fd7c1d6d1f6b623240b13e2b44263e",
+    "korean": "개미 알 더미"
+  },
+  {
+    "id": 4699,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 4700,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 4701,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 4702,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 4703,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f49dcc68f53d02e760a01e59f3687513d36b32561f660d2b126e91e6c8910f20",
+    "korean": "개미 배설물 더미"
+  },
+  {
+    "id": 4704,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "54a1f4b102d9880237771705d54d55091fb52eab2db09b5968fd7a0d031c3257",
+    "korean": "아이작의 캐러밴 자금"
+  },
+  {
+    "id": 4706,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "75d9ea6234ed9675f20a78b3f9ed5f0aedaa87225022db3acd79c1721f095e32",
+    "korean": "아쿠아 퓨라 상자"
+  },
+  {
+    "id": 4708,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c95e9e615755693de83598d020749ff313e9ca928fd9a519759db10ede8c275a",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 4709,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c95e9e615755693de83598d020749ff313e9ca928fd9a519759db10ede8c275a",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 4710,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "9a762780b3df51897846515512244165d6b93250305f6861c6342c876fc9e34c",
+    "korean": "집 모형"
+  },
+  {
+    "id": 4711,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "60aa45705461cc0c4ec60bf65c4187467a7528d0b37b8a4f0753c7eafcfbab72",
+    "korean": "링거 스탠드"
+  },
+  {
+    "id": 4712,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c6a8add21e404bfee317195ad518c193cb819dbb79a94aa08dcb35e917016802",
+    "korean": "레이크럭 알 더미"
+  },
+  {
+    "id": 4713,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c6a8add21e404bfee317195ad518c193cb819dbb79a94aa08dcb35e917016802",
+    "korean": "레이크럭 알 더미"
+  },
+  {
+    "id": 4714,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c6a8add21e404bfee317195ad518c193cb819dbb79a94aa08dcb35e917016802",
+    "korean": "레이크럭 알 더미"
+  },
+  {
+    "id": 4715,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "4b1cd1a8d584b22eafada84b58eca5f08374cbcd74fd95a4dd56778189613c2b",
+    "korean": "추종자 구급상자"
+  },
+  {
+    "id": 4716,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "dc0a63011fad993cb782be420d74419e21f69ecca72b14519e6799a88572093c",
+    "korean": "마이얼럭 알"
+  },
+  {
+    "id": 4719,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "ef90fcddc4f05f0101c43667f9a898edb9da4511f88883b553c5a140137456f0",
+    "korean": "상자"
+  },
+  {
+    "id": 4720,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "6fac93bbdcd40e78b3f8e02d5b7f0f40661d811a085ba03aaa4c5d0b41fabfd2",
+    "korean": "자동판매기"
+  },
+  {
+    "id": 4723,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "151e0887e34aab44b70d5c30717d2a1677866d79af33efcf6ae5307e214b1bc7",
+    "korean": "아가일 의료용품"
+  },
+  {
+    "id": 4724,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "d42e339ee0e9a5fb072cee9b5eb6fe3d4210d28c35ac877f60dd9c2c09056503",
+    "korean": "탄약 상자"
+  },
+  {
+    "id": 4725,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "d42e339ee0e9a5fb072cee9b5eb6fe3d4210d28c35ac877f60dd9c2c09056503",
+    "korean": "탄약 상자"
+  },
+  {
+    "id": 4726,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c79a40764de23f7cacb3671dfa1eb07bd1392a5e49d4ca752486dd036241454d",
+    "korean": "알 더미"
+  },
+  {
+    "id": 4727,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c79a40764de23f7cacb3671dfa1eb07bd1392a5e49d4ca752486dd036241454d",
+    "korean": "알 더미"
+  },
+  {
+    "id": 4728,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c79a40764de23f7cacb3671dfa1eb07bd1392a5e49d4ca752486dd036241454d",
+    "korean": "알 더미"
+  },
+  {
+    "id": 4729,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "d6a31721bc3a92a921614b898b5baf4c472b12595ad418e16341329dc597f84b",
+    "korean": "혼합 더미"
+  },
+  {
+    "id": 4730,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f3f8370bf628f8e02dbc410982ddc27fbbe373b950f5b87ce741e1c62b6dda3c",
+    "korean": "배설물 더미"
+  },
+  {
+    "id": 4731,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f3f8370bf628f8e02dbc410982ddc27fbbe373b950f5b87ce741e1c62b6dda3c",
+    "korean": "배설물 더미"
+  },
+  {
+    "id": 4732,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f3f8370bf628f8e02dbc410982ddc27fbbe373b950f5b87ce741e1c62b6dda3c",
+    "korean": "배설물 더미"
+  },
+  {
+    "id": 4733,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "bb489680ebc16edd28b5de5f25268fb9a2a696f38b26883213a9efbbda1dd71f",
+    "korean": "서류 가방"
+  },
+  {
+    "id": 4734,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "887bbc592258d2a1cb2e8404b2ef8fec40b81cddf2b3f1be6339c9062e9d7c2d",
+    "korean": "분토"
+  },
+  {
+    "id": 4735,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "887bbc592258d2a1cb2e8404b2ef8fec40b81cddf2b3f1be6339c9062e9d7c2d",
+    "korean": "분토"
+  },
+  {
+    "id": 4736,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "887bbc592258d2a1cb2e8404b2ef8fec40b81cddf2b3f1be6339c9062e9d7c2d",
+    "korean": "분토"
+  },
+  {
+    "id": 4737,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "d64657bdde73ee36c7e94f6e13f06035ce0ee121b75752a177a29c03ed09fc83",
+    "korean": "금전 출납기"
+  },
+  {
+    "id": 4739,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 4740,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 4742,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "0ad60b01d8302247d3f3ce0cc4372e0168f560fb8e3dc318a3fd3950826105fb",
+    "korean": "선셋 사르사파릴라 상자"
+  },
+  {
+    "id": 4743,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "39ad55d82fb89d7f992e576d866853c6af3e3658e041579d531a0ef481bb6606",
+    "korean": "대형 쓰레기통"
+  },
+  {
+    "id": 4744,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c95e9e615755693de83598d020749ff313e9ca928fd9a519759db10ede8c275a",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 4745,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c95e9e615755693de83598d020749ff313e9ca928fd9a519759db10ede8c275a",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 4746,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "937edaa8fb998de57f2880b6fdab01024ca1326fdaed1683e1bc381a569fa6f5",
+    "korean": "서류 보관함"
+  },
+  {
+    "id": 4747,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "9fe968576420cd86f3931807b91b6c2a06c9318e9c09823a5eeaa9b273649930",
+    "korean": "소화전"
+  },
+  {
+    "id": 4748,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "d98bfd68a15e8f28bdeaa38e508fcd972c90d02c528c1a4d712c8065f0a7b071",
+    "korean": "상품 자루"
+  },
+  {
+    "id": 4749,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "275b77ed0d25db98d4abce0ee28851e9ed27c63a6e99d1cb5fa43d04328f0323",
+    "korean": "상품 상자"
+  },
+  {
+    "id": 4750,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "6e5f456f3ea77f3a47aa7bf2d81dc90a65debd72f535b7e798fd87d2b2216fcc",
+    "korean": "냉장고"
+  },
+  {
+    "id": 4751,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "6e5f456f3ea77f3a47aa7bf2d81dc90a65debd72f535b7e798fd87d2b2216fcc",
+    "korean": "냉장고"
+  },
+  {
+    "id": 4752,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "8dbda1e8f2b13905231ddebf4c1cd53bb83114e6d1a9642fa4d786ee46444cd8",
+    "korean": "쓰레기통"
+  },
+  {
+    "id": 4753,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "8dbda1e8f2b13905231ddebf4c1cd53bb83114e6d1a9642fa4d786ee46444cd8",
+    "korean": "쓰레기통"
+  },
+  {
+    "id": 4754,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "8dbda1e8f2b13905231ddebf4c1cd53bb83114e6d1a9642fa4d786ee46444cd8",
+    "korean": "쓰레기통"
+  },
+  {
+    "id": 4755,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "95c6c6591a03db46552a0ff3850d1b49d7419f426e554be6700b58f075e4e1aa",
+    "korean": "총기 보관함"
+  },
+  {
+    "id": 4756,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c499c4fd083f7f45f6c877c4f862ca1ecce227a4b9309497b5ef35b137f8509e",
+    "korean": "총기 보관함"
+  },
+  {
+    "id": 4757,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 4758,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c9ce92f011b1fe24054ef032996343f7bdcec1c7541fa6db49b8180acf5eeca0",
+    "korean": "옷장"
+  },
+  {
+    "id": 4759,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "559493a2a3337bcb54beae7aabe95d3ac75894e14f5e6007fb20f832d4ed30e2",
+    "korean": "잔디깎이"
+  },
+  {
+    "id": 4760,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "47e7bdb23fe49a33a968b3fdfb149e7fad8549c1cca582240b9e668de764ddeb",
+    "korean": "오븐"
+  },
+  {
+    "id": 4761,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "47e7bdb23fe49a33a968b3fdfb149e7fad8549c1cca582240b9e668de764ddeb",
+    "korean": "오븐"
+  },
+  {
+    "id": 4762,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c79a40764de23f7cacb3671dfa1eb07bd1392a5e49d4ca752486dd036241454d",
+    "korean": "알 더미"
+  },
+  {
+    "id": 4763,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c79a40764de23f7cacb3671dfa1eb07bd1392a5e49d4ca752486dd036241454d",
+    "korean": "알 더미"
+  },
+  {
+    "id": 4764,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c79a40764de23f7cacb3671dfa1eb07bd1392a5e49d4ca752486dd036241454d",
+    "korean": "알 더미"
+  },
+  {
+    "id": 4765,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "5d37d431109d86e6263ddb26b4a3f4b50bb0d99c1084dcc560dcafb59e324fc0",
+    "korean": "사물함"
+  },
+  {
+    "id": 4766,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "5d37d431109d86e6263ddb26b4a3f4b50bb0d99c1084dcc560dcafb59e324fc0",
+    "korean": "사물함"
+  },
+  {
+    "id": 4767,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "0a461c04dcd183342f4566924eefeb9c4e622da8e715a263efc43d516ceef651",
+    "korean": "우체통"
+  },
+  {
+    "id": 4768,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "0a461c04dcd183342f4566924eefeb9c4e622da8e715a263efc43d516ceef651",
+    "korean": "우체통"
+  },
+  {
+    "id": 4769,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "73b1e03717ae5b2bb9354c9c429e612edb4184cbb3f9dc84618da14395b47dc9",
+    "korean": "우편함"
+  },
+  {
+    "id": 4770,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "8cb31082ba68ed425cff1db6f8b4f97f38101a1c783cc360b8b660c451d1a9c0",
+    "korean": "사마귀 알집"
+  },
+  {
+    "id": 4771,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "8cb31082ba68ed425cff1db6f8b4f97f38101a1c783cc360b8b660c451d1a9c0",
+    "korean": "사마귀 알집"
+  },
+  {
+    "id": 4772,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f9143d93bce6183e47822b7311c9b403014cb705d7614723dde8f4b1730d4ea2",
+    "korean": "금속 상자"
+  },
+  {
+    "id": 4773,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "f9143d93bce6183e47822b7311c9b403014cb705d7614723dde8f4b1730d4ea2",
+    "korean": "금속 상자"
+  },
+  {
+    "id": 4774,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "6fac93bbdcd40e78b3f8e02d5b7f0f40661d811a085ba03aaa4c5d0b41fabfd2",
+    "korean": "자동판매기"
+  },
+  {
+    "id": 4775,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "831a1cb4287d28cf328420b19f167b343c368bcea25a781c48bb9c4a82798a52",
+    "korean": "더플백"
+  },
+  {
+    "id": 4776,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "c48b695a8d9034496b6215e85835d5ff4fa48e44de96ca1e61072af3419ea753",
+    "korean": "금고"
+  },
+  {
+    "id": 4777,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "4f9f0dabcd26ae53ecb47f632b5fc4d82f35d4110e2b0fb1a3bad7fce0c5a898",
+    "korean": "금고"
+  },
+  {
+    "id": 4778,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "326098a7676c1a39202920e623ba018dcfc95ec198dc3207058974e3573dfbbd",
+    "korean": "금고"
+  },
+  {
+    "id": 4779,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "5acfcaf4c79d2300a7ae4fb14ba4ee41cb13139937dc9f60d40af67248592732",
+    "korean": "학교 책상"
+  },
+  {
+    "id": 4780,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "59e6069c0d3b78085a66c953ae72451539ab54fc860283808020db1087016cc8",
+    "korean": "박살 난 학교 책상"
+  },
+  {
+    "id": 4781,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "6fac93bbdcd40e78b3f8e02d5b7f0f40661d811a085ba03aaa4c5d0b41fabfd2",
+    "korean": "자동판매기"
+  },
+  {
+    "id": 4782,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "249fe662886b2f98b3b23efa5f03385fbc6dee4dce5820ad3e750677cd61ea99",
+    "korean": "감춰둔 공구 상자"
+  },
+  {
+    "id": 4784,
+    "category": "FNV",
+    "type": "Storage",
+    "before_sha256": "0ea97c80213444cd0981cdd1df8135048aea8dc4b0e615cbc716092d24bfe469",
+    "korean": "황무지 상인의 트렁크"
+  },
+  {
+    "id": 5209,
+    "category": "FNV",
+    "type": "Junk",
+    "before_sha256": "cfdced0c8ff8ef4a2f9e867a80969c035dc35b360a7eb45270a8943b4d7291c6",
+    "korean": "대걸레"
+  },
+  {
+    "id": 5236,
+    "category": "FNV",
+    "type": "Junk",
+    "before_sha256": "c73ded618d6266b02c975ea26fdc89654a8e0b28026a9bf1feb588f5ec381aa4",
+    "korean": "옷걸이"
+  },
+  {
+    "id": 5791,
+    "category": "FNV",
+    "type": "Junk",
+    "before_sha256": "bb84a041cf90212c552be36be7cfbdb6c767786a5bd7fd8c68a230785028af79",
+    "korean": "테르밋"
+  },
+  {
+    "id": 5864,
+    "category": "FNV",
+    "type": "Vehicles",
+    "before_sha256": "2fa21517ba5fd27b03391282e5211c680294d30f451091c8940e2bda101f4989",
+    "korean": "바지선"
+  },
+  {
+    "id": 5979,
+    "category": "FNV",
+    "type": "Vehicles",
+    "before_sha256": "530dd2b341c9860b87ba56e3f0fa08f6672ab1dc4b402430149329716f66818d",
+    "korean": "버티버드"
+  },
+  {
+    "id": 6007,
+    "category": "FNV",
+    "type": "Plants",
+    "before_sha256": "3855751f708b16414d8e5130ba5f380409916621a3b2d1347e1624f63963faef",
+    "korean": "바나나 유카"
+  },
+  {
+    "id": 6311,
+    "category": "Anchorage",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 6324,
+    "category": "Anchorage",
+    "type": "Furniture",
+    "before_sha256": "304ee4a1fdce3de6487d87415cc5e012a4724e733a80cef82948391da6af37ec",
+    "korean": "군용 간이침대"
+  },
+  {
+    "id": 6328,
+    "category": "Anchorage",
+    "type": "Storage",
+    "before_sha256": "804ffccaeab2326ae7082681f214d173c5312ebb1d4cfb35f70b012c85189775",
+    "korean": "재료통"
+  },
+  {
+    "id": 6329,
+    "category": "Anchorage",
+    "type": "Storage",
+    "before_sha256": "99c6d42ec423404c91d78d36ace40826b60c188a9a51414d765278e3ea76446d",
+    "korean": "엔진 블록"
+  },
+  {
+    "id": 6330,
+    "category": "Anchorage",
+    "type": "Storage",
+    "before_sha256": "0b2ef4fbbf1e72fbcc98cb599b10754e8027b658d7ff6458b6eae65a72e23792",
+    "korean": "망가진 소화전"
+  },
+  {
+    "id": 6331,
+    "category": "Anchorage",
+    "type": "Storage",
+    "before_sha256": "58f26edf2ca028217e74040d65c2b82a4a56838b719fc70c28431c5a5e251539",
+    "korean": "망가진 TV"
+  },
+  {
+    "id": 6332,
+    "category": "Anchorage",
+    "type": "Storage",
+    "before_sha256": "eacce6e014af34942507114b6e6697283b5d489e424048ecb5e7d72127f31239",
+    "korean": "숨겨진 환기구 은닉처"
+  },
+  {
+    "id": 6383,
+    "category": "Anchorage",
+    "type": "Junk",
+    "before_sha256": "e7284fd5ed17dba552077f8e0e3c272d28e27433c895d36485231b9fa8f6a2e7",
+    "korean": "가스탱크"
+  },
+  {
+    "id": 7071,
+    "category": "BrokenSteel",
+    "type": "Furniture",
+    "before_sha256": "4be92d3d77dab89ef2cde7e7c15583dcff26d175d1d11a6b6258037eb63294a8",
+    "korean": "보조석"
+  },
+  {
+    "id": 7072,
+    "category": "BrokenSteel",
+    "type": "Furniture",
+    "before_sha256": "8b36ca62d98aed690f0994064c7dfb942d023f12d3a32caad6264456a1eabb35",
+    "korean": "조종사석"
+  },
+  {
+    "id": 7073,
+    "category": "BrokenSteel",
+    "type": "Storage",
+    "before_sha256": "75d9ea6234ed9675f20a78b3f9ed5f0aedaa87225022db3acd79c1721f095e32",
+    "korean": "아쿠아 퓨라 상자"
+  },
+  {
+    "id": 7075,
+    "category": "BrokenSteel",
+    "type": "Storage",
+    "before_sha256": "d8d49ce4041af112bba22048d00305cb22d56c200a1e7471352984d553c8788b",
+    "korean": "재보급 상자"
+  },
+  {
+    "id": 7143,
+    "category": "BrokenSteel",
+    "type": "Junk",
+    "before_sha256": "60cbbeed8868c694d747214e070c4a71ffee5a381451767096380078e15904d7",
+    "korean": "칼 스위치"
+  },
+  {
+    "id": 7441,
+    "category": "PointLookout",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 7442,
+    "category": "PointLookout",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 7443,
+    "category": "PointLookout",
+    "type": "Furniture",
+    "before_sha256": "3f8c65be8e28b2f7c5f1fc56d549ba57c853441c6cfbdfa57bd32deaf7e25c52",
+    "korean": "벤치"
+  },
+  {
+    "id": 7447,
+    "category": "PointLookout",
+    "type": "Furniture",
+    "before_sha256": "45a806846820b860e97b3a953e4c8bb669eed273ba27ff767ea384affb0d6041",
+    "korean": "접이식 의자"
+  },
+  {
+    "id": 7448,
+    "category": "PointLookout",
+    "type": "Furniture",
+    "before_sha256": "45a806846820b860e97b3a953e4c8bb669eed273ba27ff767ea384affb0d6041",
+    "korean": "접이식 의자"
+  },
+  {
+    "id": 7449,
+    "category": "PointLookout",
+    "type": "Furniture",
+    "before_sha256": "eecf9f94b9a1ad5bd55b28fceeb59ba4b2386de094feee66db1a7cb238864dac",
+    "korean": "좌석"
+  },
+  {
+    "id": 7454,
+    "category": "PointLookout",
+    "type": "Furniture",
+    "before_sha256": "c5ff1e829448a0e70fb3bd4ba0e71d4e8fec7a895f7efe7eceb112e707973293",
+    "korean": "휠체어"
+  },
+  {
+    "id": 7455,
+    "category": "PointLookout",
+    "type": "Storage",
+    "before_sha256": "3be868abec4c500ada293fd493066487b3c8a805f3b323e7a790d9d43cab0445",
+    "korean": "블랙박스 녹음기"
+  },
+  {
+    "id": 7456,
+    "category": "PointLookout",
+    "type": "Storage",
+    "before_sha256": "13c19232cb15dacd2de86b9ec0b07aafec9ac53b4e2d22053de5ca56870ee9a9",
+    "korean": "관"
+  },
+  {
+    "id": 7458,
+    "category": "PointLookout",
+    "type": "Storage",
+    "before_sha256": "403c2715a64f00c6e8d4229ebcf2f155f48985059a339e7196a6babad2d14e11",
+    "korean": "TD-0181: 얭, 왕"
+  },
+  {
+    "id": 7459,
+    "category": "PointLookout",
+    "type": "Storage",
+    "before_sha256": "26fc29e59e52e83a7ca26f742554e715f86f41081cc784a308933d6d980711ce",
+    "korean": "비어있는 금고"
+  },
+  {
+    "id": 7460,
+    "category": "PointLookout",
+    "type": "Storage",
+    "before_sha256": "42fbd89b7680efaa4eb0ff9ca5dc60630cc2f0b8ad78701177afff1189256233",
+    "korean": "은행 대여 금고"
+  },
+  {
+    "id": 7544,
+    "category": "PointLookout",
+    "type": "Junk",
+    "before_sha256": "232cba90736c817bce0f9606e93a2027721f4c56a6636b18639b6d71421e167d",
+    "korean": "인터컴"
+  },
+  {
+    "id": 7652,
+    "category": "Zeta",
+    "type": "Furniture",
+    "before_sha256": "985b90378239d48d803c6577a4c7f0981651afa054e9955b2afd0c8c0c7627dc",
+    "korean": "지휘관석"
+  },
+  {
+    "id": 7766,
+    "category": "Zeta",
+    "type": "Junk",
+    "before_sha256": "e2704a9f8dd7271657d037f9a1a4e94f3e2395861d8ff0496b34373d8d421755",
+    "korean": "로봇 제어"
+  },
+  {
+    "id": 7922,
+    "category": "DeadMoney",
+    "type": "Structures",
+    "before_sha256": "a0b335187d03d232437239efa10faf632355c72f7e4bdabc10f056780918f4af",
+    "korean": "빌라 분수"
+  },
+  {
+    "id": 7927,
+    "category": "DeadMoney",
+    "type": "Walls",
+    "before_sha256": "fa77a5252d38a04cd913a3797530c438cf5b349501b7d44d8265e3e949111bf5",
+    "korean": "게이트"
+  },
+  {
+    "id": 7932,
+    "category": "DeadMoney",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 7933,
+    "category": "DeadMoney",
+    "type": "Furniture",
+    "before_sha256": "f816a74c2310179d8785838dfadd3f6fdaf7e857cce144acd6433199c8fa53d3",
+    "korean": "침대"
+  },
+  {
+    "id": 8706,
+    "category": "DeadMoney",
+    "type": "Furniture",
+    "before_sha256": "d9093d6de8d759226fe60f5a3e680d2f0e64bbbf749a393f7bf4648d6ef43062",
+    "korean": "전기 핫플레이트"
+  },
+  {
+    "id": 7939,
+    "category": "DeadMoney",
+    "type": "Storage",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 7941,
+    "category": "DeadMoney",
+    "type": "Storage",
+    "before_sha256": "8dbda1e8f2b13905231ddebf4c1cd53bb83114e6d1a9642fa4d786ee46444cd8",
+    "korean": "쓰레기통"
+  },
+  {
+    "id": 7942,
+    "category": "DeadMoney",
+    "type": "Storage",
+    "before_sha256": "8dbda1e8f2b13905231ddebf4c1cd53bb83114e6d1a9642fa4d786ee46444cd8",
+    "korean": "쓰레기통"
+  },
+  {
+    "id": 7943,
+    "category": "DeadMoney",
+    "type": "Storage",
+    "before_sha256": "f48889357806eadf93e3d63916610106af87e65c8cf76238ad0d5ca251eaf29b",
+    "korean": "시체"
+  },
+  {
+    "id": 7944,
+    "category": "DeadMoney",
+    "type": "Storage",
+    "before_sha256": "210e51e019366706681f12e78b4f8396fb598b04074eb44faf0a8ad6a6930a70",
+    "korean": "책상"
+  },
+  {
+    "id": 7945,
+    "category": "DeadMoney",
+    "type": "Storage",
+    "before_sha256": "e9cf9537c5b4e670b4681c478a49bf930f2e594b79817f731f79e9f7d03783e5",
+    "korean": "침실용 탁자"
+  },
+  {
+    "id": 7947,
+    "category": "DeadMoney",
+    "type": "Storage",
+    "before_sha256": "dfc0c15480ad6d5840ddf5c9828f6eac9e303de68a50bde6bd91f6e1ee43bcb4",
+    "korean": "환기구"
+  },
+  {
+    "id": 7996,
+    "category": "DeadMoney",
+    "type": "Junk",
+    "before_sha256": "ca4fa0183163c1994d87a035e50b2622c085c22d47812ae6be1989936911bd66",
+    "korean": "의류 거치대"
+  },
+  {
+    "id": 8004,
+    "category": "DeadMoney",
+    "type": "Junk",
+    "before_sha256": "1424a01e7f2b0b11cd9dec4303a58b66781e4c91c9cf1f20274712590d910a9c",
+    "korean": "확성기"
+  },
+  {
+    "id": 8069,
+    "category": "HonestHearts",
+    "type": "Furniture",
+    "before_sha256": "4dfbf897e8efd451b7c2f69c7769d6cc15bc36352b15426c66f219a656bebb0c",
+    "korean": "빅호너 가죽 침대"
+  },
+  {
+    "id": 8073,
+    "category": "HonestHearts",
+    "type": "Storage",
+    "before_sha256": "c2333d3134fd0a48da9ae082967463ca2f5f930e0404f55e7809693ab62b8a19",
+    "korean": "토기"
+  },
+  {
+    "id": 8074,
+    "category": "HonestHearts",
+    "type": "Storage",
+    "before_sha256": "c2333d3134fd0a48da9ae082967463ca2f5f930e0404f55e7809693ab62b8a19",
+    "korean": "토기"
+  },
+  {
+    "id": 8075,
+    "category": "HonestHearts",
+    "type": "Storage",
+    "before_sha256": "ef90fcddc4f05f0101c43667f9a898edb9da4511f88883b553c5a140137456f0",
+    "korean": "상자"
+  },
+  {
+    "id": 8076,
+    "category": "HonestHearts",
+    "type": "Storage",
+    "before_sha256": "ef90fcddc4f05f0101c43667f9a898edb9da4511f88883b553c5a140137456f0",
+    "korean": "상자"
+  },
+  {
+    "id": 8077,
+    "category": "HonestHearts",
+    "type": "Storage",
+    "before_sha256": "831a1cb4287d28cf328420b19f167b343c368bcea25a781c48bb9c4a82798a52",
+    "korean": "더플백"
+  },
+  {
+    "id": 8078,
+    "category": "HonestHearts",
+    "type": "Storage",
+    "before_sha256": "41f009ec6ee6b5e61d46d110b56228cc4a2f30351b244267920fec33ffe25b74",
+    "korean": "속이 빈 나무"
+  },
+  {
+    "id": 8708,
+    "category": "OWB",
+    "type": "Furniture",
+    "before_sha256": "b2d5fdb5f30bfd84a5cfdcf6532ba101058a19e6ca450994c63d314e771c66df",
+    "korean": "핫플레이트"
+  },
+  {
+    "id": 8253,
+    "category": "OWB",
+    "type": "Storage",
+    "before_sha256": "0d79458cf62da00bf598277bd2447bc8b00bdf5fd3b3d57d87887c40b87b9c3a",
+    "korean": "수상한 통"
+  },
+  {
+    "id": 8254,
+    "category": "OWB",
+    "type": "Storage",
+    "before_sha256": "d5597aebee4f5b8cc43d0fcbfc7f31e251619ea16e86518a71518ffe33d3d44a",
+    "korean": "전자 상자"
+  },
+  {
+    "id": 8255,
+    "category": "OWB",
+    "type": "Storage",
+    "before_sha256": "4f9f0dabcd26ae53ecb47f632b5fc4d82f35d4110e2b0fb1a3bad7fce0c5a898",
+    "korean": "금고"
+  },
+  {
+    "id": 8256,
+    "category": "OWB",
+    "type": "Storage",
+    "before_sha256": "bb08aa27e4cf78eab00f6a5a2f93237714278c7c3889263769984d1e9adfed6f",
+    "korean": "견본 상자"
+  },
+  {
+    "id": 8257,
+    "category": "OWB",
+    "type": "Storage",
+    "before_sha256": "dfc0c15480ad6d5840ddf5c9828f6eac9e303de68a50bde6bd91f6e1ee43bcb4",
+    "korean": "환기구"
+  },
+  {
+    "id": 8461,
+    "category": "OWB",
+    "type": "Junk",
+    "before_sha256": "4ce2cf97a4ef6a7a2882c9140976a24bb763a98cca8d3a7dedea5ee23b070924",
+    "korean": "걸린 고기"
+  },
+  {
+    "id": 8526,
+    "category": "OWB",
+    "type": "Junk",
+    "before_sha256": "401990dec2d0ab70c7fa85d704261670eac5741ff01340faaa341b680b1abb90",
+    "korean": "손상된 프로토타입"
+  },
+  {
+    "id": 8528,
+    "category": "OWB",
+    "type": "Junk",
+    "before_sha256": "401990dec2d0ab70c7fa85d704261670eac5741ff01340faaa341b680b1abb90",
+    "korean": "손상된 프로토타입"
+  },
+  {
+    "id": 8531,
+    "category": "OWB",
+    "type": "Junk",
+    "before_sha256": "401990dec2d0ab70c7fa85d704261670eac5741ff01340faaa341b680b1abb90",
+    "korean": "손상된 프로토타입"
+  },
+  {
+    "id": 8536,
+    "category": "OWB",
+    "type": "Junk",
+    "before_sha256": "74047efde30140425dddc487d3c7c8b0a8087cc29cb6b7afa48315edae5fa6b8",
+    "korean": "걸어 다니는 눈알"
+  },
+  {
+    "id": 8612,
+    "category": "LonesomeRoad",
+    "type": "Storage",
+    "before_sha256": "52037dde357044b2b78a3fca6ae67bb282b0cc3d6db4e082d3b6371db1fde4ad",
+    "korean": "손상된 배송 상자"
+  },
+  {
+    "id": 8613,
+    "category": "LonesomeRoad",
+    "type": "Storage",
+    "before_sha256": "2315e6b60cfb4a93e2396e3c437de4f572b48ef797627da50d4a0edc528dc2c3",
+    "korean": "파괴된 아이봇"
+  },
+  {
+    "id": 8614,
+    "category": "LonesomeRoad",
+    "type": "Storage",
+    "before_sha256": "b6226a1426214a0c7d63568ab7637f59aafe2bec603c6b586068c23546bcb1fe",
+    "korean": "납땜된 금속 상자"
+  },
+  {
+    "id": 8615,
+    "category": "LonesomeRoad",
+    "type": "Storage",
+    "before_sha256": "cc97727a71456ceca1659dee1adf0363d172fa7d70a0b1cc41724c1f6fe72b41",
+    "korean": "군수품 상자"
+  },
+  {
+    "id": 8616,
+    "category": "LonesomeRoad",
+    "type": "Storage",
+    "before_sha256": "6651e546eee4951939d7b62f1070204b5d3733b7bc1a3d8ddc38b66ea3089b33",
+    "korean": "낙인찍힌 자 시체"
+  },
+  {
+    "id": 8617,
+    "category": "LonesomeRoad",
+    "type": "Storage",
+    "before_sha256": "6651e546eee4951939d7b62f1070204b5d3733b7bc1a3d8ddc38b66ea3089b33",
+    "korean": "낙인찍힌 자 시체"
+  },
+  {
+    "id": 8618,
+    "category": "LonesomeRoad",
+    "type": "Storage",
+    "before_sha256": "6651e546eee4951939d7b62f1070204b5d3733b7bc1a3d8ddc38b66ea3089b33",
+    "korean": "낙인찍힌 자 시체"
   }
 ]
